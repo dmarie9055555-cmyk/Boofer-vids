@@ -15,6 +15,17 @@ Each video
 5. Build new sets, giant, cast and shots for THIS story. kit/film5 and kit/work5 hold the engine and one finished example (Not My Child): reuse the engine, never its giant, town, shots or music. Vertical needs VERT=1.
 6. Check: stills of every shot (nothing blocking faces, camera not inside objects), single-frame jump scan inside shots, captions clear of faces and of the lowest part of the screen, frame count and duration, about -14 LUFS, speech check of the final mix against the script.
    Known traps: light rays must ramp as the sun leaves view; looping clouds must fade before they wrap; poses must ease, never switch.
-7. Encode 1080x1920, 30 fps, H.264 + AAC, under 100 MB. Upload as a GitHub release asset and confirm the public link opens.
-8. Schedule in Metricool (brand 9208443): TikTok with isAigc true; YouTube as type short, madeForKids false, with its own title. Confirm with getScheduledPosts.
-9. Add the story to used_stories/stories.md, commit and push. Delete release assets older than 14 days once their posts are live.
+7. Encode 1080x1920, 30 fps, H.264 + AAC, yuv420p, faststart, about 3.6 Mbps so the file is under 90 MB. Run `./publish_media.sh file.mp4` (pushes to the `media` branch) and confirm the printed link returns 200. GitHub releases are not permitted from Claude sessions; do not use them.
+8. Metricool createScheduledPost, brand 9208443, media = that link, autoPublish true, draft false. One call per network, because the evening times differ.
+   TikTok: tiktokData {title (required), privacyOption PUBLIC_TO_EVERYONE, isAigc true}.
+   YouTube: youtubeData {title, type short, privacy public, madeForKids false, category FILM_ANIMATION}.
+   Metricool copies the file to its own storage (media in the reply starts with static.metricool.com). Check that, then confirm both with getScheduledPosts.
+9. Add the story to used_stories/stories.md, commit and push to main.
+
+Slots: the run that starts about 03:41 makes the 10:00 video (both networks). The run that starts about 11:41 makes the YouTube 16:00 / TikTok 18:00 video.
+If the slot time has passed when the video is ready, use the next strong hour the same day (up to 20:00). Later than that, keep it for the next day's 10:00 and say so.
+Before starting, check getScheduledPosts so that a slot never gets two videos. Ignore the item titled TEST DRAFT.
+
+Tested 2026-12-23: voice download from elevenlabsusercontent.com, setup.sh from empty, push to this repository, Metricool importing from the media branch. Not yet tested: a whole unattended run, and a live publish.
+
+Time and size: aim for 1:45 to 2:20 of narration. Rendering takes roughly 25 minutes on 2 cores. Render in chunks in the background and keep the session working until it is done.
