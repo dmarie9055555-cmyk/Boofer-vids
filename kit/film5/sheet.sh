@@ -1,0 +1,3 @@
+# sheet.sh out cols times...
+o=$1;c=$2;shift 2;i=0;a="";for t in "$@";do ffmpeg -y -v error -i /tmp/s_$t.ppm -vf "scale=300:-1,drawtext=text=$t:x=6:y=6:fontsize=22:fontcolor=white:box=1:boxcolor=black@.6" /tmp/q_$(printf %03d $i).png;i=$((i+1));done
+ffmpeg -y -v error -framerate 1 -i /tmp/q_%03d.png -frames:v 1 -vf "tile=${c}x$(( (i+c-1)/c ))" $o;rm /tmp/q_*.png
