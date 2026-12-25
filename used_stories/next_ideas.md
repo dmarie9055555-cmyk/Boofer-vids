@@ -10,7 +10,7 @@ For the 3:41 AM run on 2026-12-25, posting 10:00 AM Christmas Day on both networ
 - Original characters and designs; traditional public-domain Christmas figures are fine, characters from films, books or adverts are not.
 - Only for 2026-12-25. If that slot is missed, mark this EXPIRED and go to request 2.
 
-## Request 2 - STATUS: OPEN - FOLKLORE HORROR (asked 2026-12-24)
+## Request 2 - STATUS: DONE 2026-12-25 ("In This World, If She Washes YOUR Shirt, You're Gone") - FOLKLORE HORROR (asked 2026-12-24)
 For the run after the Christmas one: 11:41 AM on 2026-12-25, posting YouTube 4:00 PM and TikTok 6:00 PM.
 - No giant. Make the story about folklore horror characters.
 - Traditional, public-domain folklore creatures (old legends, not a modern film, game, book or internet character), in our own original design.
