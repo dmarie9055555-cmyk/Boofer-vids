@@ -3,7 +3,7 @@ Each run does the FIRST request below whose status is OPEN, and only that one. A
 Everything else stays: "In this world" opening, one rule, twist, same voice, yellow captions, checks, title and hashtag rules, and different from every used story.
 When the video is scheduled, change that request's status to DONE with the date and title, and push. When none is OPEN, go back to the giant prompt.
 
-## Request 1 - STATUS: OPEN - CHRISTMAS (asked 2026-12-25)
+## Request 1 - STATUS: DONE 2026-12-25 ("In This World, You Only Get ONE Present") - CHRISTMAS (asked 2026-12-25)
 For the 3:41 AM run on 2026-12-25, posting 10:00 AM Christmas Day on both networks.
 - Make the story about Christmas. No giant is needed.
 - Do not reuse the snowy harbor town, the icy blue and white look or the red scarf from The Giant Grows When You Lie.
