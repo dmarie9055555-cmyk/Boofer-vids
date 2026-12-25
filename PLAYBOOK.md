@@ -8,7 +8,7 @@ Owner's decisions (2026-12-23)
 Each video
 1. `bash setup.sh`. Read kit/TOWN_STORY_DIRECTOR.md, used_stories/stories.md and the posts already scheduled in Metricool (stop if this slot is filled).
 2. Script. Owner's prompt: "make me a in this world video with a giant villain or giant outstanding character".
-   If used_stories/next_ideas.md has an OWNER REQUEST with STATUS: OPEN, that request replaces this prompt for that video.
+   If used_stories/next_ideas.md has owner requests with STATUS: OPEN, the first open one replaces this prompt for that video (one request per run).
    Starts "In this world". One rule, one break, two escalations, a reveal that pays off the opening. About 2,500 characters, spoken length under 2:50 (YouTube Short limit is 3:00).
    Must differ from EVERY used story in all of: giant's body and nature, world and setting, rule, hero, reason for the rule, twist, ending, colour palette and opening shot. If it can be described as an earlier story with parts swapped, start again. Original characters only.
 3. Voice: ElevenLabs, voice Adam (voice_id bfGb7JTLUnZebZRiFYyq, model eleven_v4), auto-tagged. Check credits first with account_get_usage; stop and tell the owner if they will not cover it. ElevenLabs is for the voice only.
