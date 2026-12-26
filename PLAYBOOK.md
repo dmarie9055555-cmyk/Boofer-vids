@@ -30,3 +30,4 @@ Before starting, check getScheduledPosts so that a slot never gets two videos. I
 Tested 2026-12-23: voice download from elevenlabsusercontent.com, setup.sh from empty, push to this repository, Metricool importing from the media branch. Not yet tested: a whole unattended run, and a live publish.
 
 Time and size: aim for 1:45 to 2:20 of narration. Rendering takes roughly 25 minutes on 2 cores. Render in chunks in the background and keep the session working until it is done.
+   More traps (2026-12-26): set the moving group's position BEFORE the shot function runs, or anything placed with world() is wrong on the first frame of a shot or render chunk. Keep trees and tall grass out of the places where people act. The voice can run over 3:00: shorten the gaps and use a tempo of up to 1.06 instead of buying a second take.
