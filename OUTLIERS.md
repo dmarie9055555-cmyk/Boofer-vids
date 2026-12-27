@@ -37,4 +37,6 @@ Take the highest one that is OPEN, or beat it with a better idea. Mark it USED w
 5. 12 OPEN - Your echo answers back. Today it answered first.
 6. 12 OPEN - Nobody may say goodbye, because the giant doorman hears it as "come in".
 7. 11 OPEN - You get one mistake a year, and the giant with the eraser is already in our street.
+0. 15 USED 2026-12-27 (10:00) - Five-second rule: whatever stays on the floor for five seconds belongs to the giant puppy under the town.
+0b. 13 OPEN - Every time you say "five more minutes" in bed, somebody else gets those minutes, and the giant clockmaker sells them.
 RESERVED for Diana's preview: Never yawn first (the Sleepless). Do not use it unless she asks.

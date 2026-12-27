@@ -1,4 +1,5 @@
 # Log: one entry per video (newest first)
 | Date | Title | Measured | Best | Weakest | Next time | Views 24h / 7d |
 |---|---|---|---|---|---|---|
+| 2026-12-27 | In This World, You Get FIVE Seconds to Pick It Up (123 s) | own motion 60%, stiff 3%, frozen 0, median shot 1.33 s (fast gags on purpose), saturation .47, -14.5 LUFS, 3.6 words a second | twist planted three times (statue hand, five thumps, broccoli) and a countdown used three ways: scary, funny, silly | first pass had the same statue behind every town shot, and floor filling the lower third | plan the background of every shot in the shot list; put people nearer the camera from the start | |
 | 2026-12-27 | PREVIEW, not posted: Music box town (21 s) | own motion 79.8%, stiff 0%, frozen 0, median shot 1.13 s, -14.1 LUFS, 3.1 words a second | the giant who controls the dance cannot stop either | first pass had tiny people, a blurry floor and two cameras blocked by houses | place cameras closer first, paint floors as a sharp texture | not posted |
