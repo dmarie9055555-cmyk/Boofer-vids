@@ -33,6 +33,8 @@ At most five passes. If a pass improves nothing, rebuild that shot in a differen
 - Big things read big only when near, with a low camera looking up.
 - Show it, then top it: first show exactly what the words say, then push it further than the words.
 
+- Learned from the music box preview: people fill at least a third of the frame height in medium shots; check every camera is not inside or behind a house; paint floors as a sharp texture (2048 px) and keep them off pure white; captions over 13 letters shrink to fit or take two lines, and spelled-out numbers are the usual ones that run off the edge.
+
 ## 3. Long videos: what is popular (seen 2026-12-27, last month's most viewed)
 | Video | Views | Length | Engine |
 |---|---|---|---|
