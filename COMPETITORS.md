@@ -1,6 +1,6 @@
 # Competitor study (YouTube, signed-out browser) - LAST CHECKED: 2026-12-27
 Learn the pattern. Never copy a title, story, character, town or thumbnail.
-NIGHTLY SCAN: also do steps 4, 5 and 7 of section 4 in skill/SKILL.md (one new technique, views in the log, hits against flops from one channel), and keep topics inside the lane in section 1b.
+NIGHTLY SCAN: follow kit/RADAR.md. Also do steps 4, 5 and 7 of section 4 in skill/SKILL.md (one new technique, views in the log, hits against flops from one channel), and keep topics inside the lane in section 1b.
 | Channel | Subscribers | Strongest Shorts seen | What works |
 |---|---|---|---|
 | TeamDeam | 1.08M | "If Your Name Is INSIDE Her Name..." 13M in 9 days (2:53 long), 8.8M, 5.8M | Rules about the viewer's own name, crush, age. People test it on themselves |
