@@ -1,3 +1,5 @@
+> **2026-12-27: Diana rejected the film5 ink look ("it look terrible"). Use kit/film6 (read its README.md) for long videos, never kit/film5. Do not post any long video until she has approved the film6 preview. She asked for better background detail, sound effects and visual effects.**
+
 # Long YouTube videos (Diana, 2026-12-27)
 ## LOOK: ink comic style (Diana's choice, 2026-12-27; long videos only, Shorts keep the blocky look)
 She sent a clip and asked for long videos to look like it. We learned its technique and built our own version. Never use its characters, school, story, glasses-wearing hero, eye counter or lines.
