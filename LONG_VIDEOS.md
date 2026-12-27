@@ -7,5 +7,5 @@ Story: "In this world" rule in the first 5 seconds, then five or six chapters, e
 Render in chunks of about 20 seconds in the background, keep each finished chunk, keep the session working, and make the last check on the joined film. Budget about 2 to 3 hours. If it cannot reach 8 minutes with every check passed, do not pad it: finish it as long as the story is good, at 5 minutes or more, and say so.
 File: must be under 90 MB, so about 1.2 Mbps video at 8 to 10 minutes (x264 preset slow, two passes) plus 128k audio. Look at dark and fast scenes for blocking; use 1280x720 if 1080p looks blocky.
 Publish: `BRANCH=media-long ./publish_media.sh film.mp4 cover.jpg`
-youtubeData: type "video", privacy public, madeForKids false, category FILM_ANIMATION. Title under 70 characters, a rule or a threat, one capital word, no #shorts. Description: two-line hook, then chapter times starting at 0:00, then #AIvideos #inthistown #Boofer.
+Post with Buffer (PLAYBOOK step 8), YouTube channel only: metadata.youtube type regularVideo, categoryId "1", privacy public, madeForKids false. Must be under 15 minutes. Title under 70 characters, a rule or a threat, one capital word, no #shorts. Description: two-line hook, then chapter times starting at 0:00, then #AIvideos #inthistown #Boofer.
 Record it in used_stories/stories.md under the word LONG.

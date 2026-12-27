@@ -6,12 +6,11 @@ Owner's decisions (2026-12-23, changed 2026-12-27)
 - Never reuse a video, footage or story, and no compilations.
 - Study competitors: read COMPETITORS.md, OUTLIERS.md (ranked topics) and RESULTS.md (what worked for us) before writing. The nightly scan keeps the last two fresh.
 - Do not post several versions of the same video: every upload is a different story.
-- Re-check getBestTimeToPostByNetwork weekly.
 - Post without asking for approval. Not made for kids (madeForKids false). Every story incredibly different.
 - If a video fails any check below, do not post it. Skip the slot and tell the owner why. Never post filler or a repeat.
 
 Each video
-1. `bash setup.sh`. Read kit/TOWN_STORY_DIRECTOR.md, COMPETITORS.md, OUTLIERS.md, RESULTS.md, used_stories/stories.md and the posts already scheduled in Metricool (stop if this slot is filled).
+1. `bash setup.sh`. Read kit/TOWN_STORY_DIRECTOR.md, COMPETITORS.md, OUTLIERS.md, RESULTS.md, used_stories/stories.md and the posts already in Buffer for that day (list_posts, scheduled and sent; stop if this slot is filled).
 2. Script. Owner's prompt: "make me a in this world video with a giant villain or giant outstanding character".
    If used_stories/next_ideas.md has owner requests with STATUS: OPEN, the first open one replaces this prompt for that video (one request per run).
    Starts "In this world". One rule, one break, two escalations, a reveal that pays off the opening. About 2,500 characters, spoken length under 2:50 (YouTube Short limit is 3:00).
@@ -25,20 +24,23 @@ Each video
    Known traps: light rays must ramp as the sun leaves view; looping clouds must fade before they wrap; poses must ease, never switch.
    Cover: render one strong still WITHOUT captions (a frightened face and a huge threat, clear sky in the top third), then `python3 /home/claude/voice/cover.py still.png "NEVER YAWN FIRST" cover.jpg YAWN`. Five words at most. Look at it. Open the video itself on an equally strong frame, because many viewers only ever see that.
 7. Encode 1080x1920, 30 fps, H.264 + AAC, yuv420p, faststart, about 3.6 Mbps so the file is under 90 MB. Run `./publish_media.sh file.mp4 cover.jpg` (pushes to the `media` branch) and confirm the printed link returns 200. GitHub releases are not permitted from Claude sessions; do not use them.
-8. Metricool createScheduledPost, brand 9208443, media = that link, autoPublish true, draft false. One call per network, because the evening times differ.
-   TikTok: tiktokData {title (required), privacyOption PUBLIC_TO_EVERYONE, isAigc true}.
-   Cover on both: videoThumbnailUrl = the cover's link. If the request is refused because of the cover (VIDEO_THUMBNAIL_NOT_APPLICABLE), send it again without that field.
-   If Metricool refuses because of a monthly post limit, do not retry and do not upgrade anything: stop and tell the owner.
-   YouTube: youtubeData {title, type short, privacy public, madeForKids false, category FILM_ANIMATION}.
-   Metricool copies the file to its own storage (media in the reply starts with static.metricool.com). Check that, then confirm both with getScheduledPosts.
+8. Post with BUFFER (Diana moved off Metricool on 2026-12-27; do not use Metricool). Free plan: 3 channels, 10 waiting posts per channel, about 2,000 tool calls a month, so use at most 10 Buffer calls per run and never poll.
+   organizationId 6b30c0bfa5ce6d526cbece37 | YouTube "boofer" channelId 6b30c18eff36e1dda2f70b18 | TikTok "boofervids" channelId 6b30c1c5ff36e1dda2f70c96
+   a. upload_asset with the raw.githubusercontent.com link of the mp4 (once; use the same asset id for both posts). If status is processing, wait a minute, then list_assets.
+   b. create_post on each channel: schedulingType automatic, mode customScheduled, dueAt with the America/Chicago offset, assets [{video:{id, metadata:{thumbnailOffset: ms}}}].
+      YouTube metadata.youtube: type short, title, categoryId "1", privacy public, madeForKids false. TikTok metadata.tiktok: title, isAiGenerated true.
+      thumbnailOffset = the strongest frame (frightened face plus threat). Buffer takes a frame, not a separate picture, so cover.jpg is not uploaded; the first frame of the video must be just as strong.
+   c. The reply must say status scheduled with the right dueAt. If a call errors, check list_posts before trying again, so nothing is posted twice.
+   If Buffer refuses because of a plan limit, do not upgrade or buy credits: stop and tell the owner.
+   Tested 2026-12-27: upload from the media branch and drafts on both channels.
 9. Add the story to used_stories/stories.md, commit and push to main.
 
 Slots (America/Chicago), same time on both networks: 10:00, 12:00, 14:00, 16:00, 18:00. Runs start 23:41, 03:41, 07:41, 11:41, 15:41.
 Each run takes the EARLIEST empty slot that is at least 2 hours away (the 23:41 run looks at the next day). Normally that is 23:41 -> next day 10:00, 03:41 -> 12:00, 07:41 -> 14:00, 11:41 -> 16:00, 15:41 -> 18:00. Fill one slot per run.
 If the slot time has passed when the video is ready, use the next strong hour the same day (up to 20:00, and not a time another post already has). Later than that, keep it for the next day's 10:00 and say so.
-Before pushing to main, run `git pull --rebase`, because runs can overlap. Before starting, check getScheduledPosts so that a slot never gets two videos. Ignore the item titled TEST DRAFT.
+Before pushing to main, run `git pull --rebase`, because runs can overlap. Before starting, check Buffer list_posts so that a slot never gets two videos.
 
-Tested 2026-12-23: setup.sh from empty, push to this repository, Metricool importing from the media branch. Not yet tested: a whole unattended run, and a live publish.
+Tested 2026-12-23: setup.sh from empty, push to this repository. Not yet tested: a whole unattended run, and a live publish.
 
 Time and size: aim for 1:45 to 2:20 of narration. Rendering takes roughly 25 minutes on 2 cores. Render in chunks in the background and keep the session working until it is done.
    More traps (2026-12-26): set the moving group's position BEFORE the shot function runs, or anything placed with world() is wrong on the first frame of a shot or render chunk. Keep trees and tall grass out of the places where people act. The voice can run over 3:00: shorten the gaps and trim the script.

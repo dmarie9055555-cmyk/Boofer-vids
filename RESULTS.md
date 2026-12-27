@@ -1,5 +1,5 @@
 # Results log (filled in by the nightly scan)
-Views are what the public page or Metricool shows on that date. 24h = first check at least 24 hours after posting.
+Views are what the public page or Buffer shows on that date. 24h = first check at least 24 hours after posting.
 | Posted | Title | Network | Views (date checked) | Notes |
 |---|---|---|---|---|
 | 2026-12-26 16:00 | The SUN Is a Giant and She's Running Away | YouTube | 1.4K (12-27, under 24h) | sweet, tag game |
@@ -14,7 +14,7 @@ Views are what the public page or Metricool shows on that date. 24h = first chec
 Typical boofer Short: 1.4K. Too few videos to be sure of anything yet.
 
 ## Watch time: where people leave
-For each video checked, add a line: title, length, average seconds watched, share watched to the end (Metricool; write "not available" if empty). Exact second-by-second drop-off is not available there, so do not claim it.
+For each video checked, add a line: title, length, average seconds watched, share watched to the end (Buffer metrics; write "not available" if empty). Exact second-by-second drop-off is not available there, so do not claim it.
 - Under 3 seconds on average: the hook failed. Next video: clearer danger in the first picture and fewer words before the rule.
 - Leaves by the middle: too slow. Next video: cut 15 seconds, raise the danger sooner.
 - Watched most of it but few views: the title or cover failed. Next video: a more personal title.
