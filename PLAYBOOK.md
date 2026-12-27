@@ -3,7 +3,7 @@
 Owner's decisions (2026-12-23, changed 2026-12-27)
 - QUALITY FIRST, with a goal of FIVE Shorts a day on both networks; see Slots and Quality bar. A missed slot is better than a weak video. Long YouTube videos too: LONG_VIDEOS.md.
 - NO ElevenLabs for anything. The voice is the free local narrator in kit/voice.
-- Never reuse a video, footage or story, and no compilations.
+- Never reuse a video, footage or story, and no compilations. One exception, asked for by Diana: each long video is also cut into numbered TikTok parts (LONG_VIDEOS.md). Those posts at :30 past the hour do not fill a Short's slot.
 - Every video is based on what is popular NOW (2026-12-27): the subject comes from the top OPEN topic in OUTLIERS.md, which the nightly scan refreshes from competitors on YouTube and TikTok. Use the giant when it makes that topic stronger. Popular means the subject, feeling and pace: the story, characters, title and pictures are always our own.
 - Of each day's five videos, at least three follow the day's strongest trend patterns, and no two of them use the same pattern.
 - Do not ask Diana for permission to change topics, scripts, style, voice settings, posting times or this playbook (2026-12-27). Make the change, then tell her in one line. Still ask before anything that costs money, deletes a posted video, opens or connects an account, or shares private information.
@@ -33,7 +33,7 @@ Each video
    Known traps: light rays must ramp as the sun leaves view; looping clouds must fade before they wrap; poses must ease, never switch.
    Cover: render one strong still WITHOUT captions (a frightened face and a huge threat, clear sky in the top third), then `python3 /home/claude/voice/cover.py still.png "NEVER YAWN FIRST" cover.jpg YAWN`. Five words at most. Look at it. Open the video itself on an equally strong frame, because many viewers only ever see that.
 7. Encode 1080x1920, 30 fps, H.264 + AAC, yuv420p, faststart, about 3.6 Mbps so the file is under 90 MB. Run `./publish_media.sh file.mp4 cover.jpg` (pushes to the `media` branch) and confirm the printed link returns 200. GitHub releases are not permitted from Claude sessions; do not use them.
-8. Post with BUFFER (Diana moved off Metricool on 2026-12-27; do not use Metricool). Free plan: 3 channels, 10 waiting posts per channel, about 2,000 tool calls a month, so use at most 10 Buffer calls per run and never poll.
+8. Post with BUFFER (Diana moved off Metricool on 2026-12-27; do not use Metricool). Free plan: 3 channels, 10 waiting posts per channel, about 2,000 tool calls a month, so use at most 6 Buffer calls per Short and never poll.
    organizationId 6b30c0bfa5ce6d526cbece37 | YouTube "boofer" channelId 6b30c18eff36e1dda2f70b18 | TikTok "boofervids" channelId 6b30c1c5ff36e1dda2f70c96
    a. upload_asset with the raw.githubusercontent.com link of the mp4 (once; use the same asset id for both posts). If status is processing, wait a minute, then list_assets.
    b. create_post on each channel: schedulingType automatic, mode customScheduled, dueAt with the America/Chicago offset, assets [{video:{id, metadata:{thumbnailOffset: ms}}}].

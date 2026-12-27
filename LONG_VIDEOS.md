@@ -8,8 +8,8 @@ She sent a clip and asked for long videos to look like it. We learned its techni
 - Its moves, to use all through: (1) open on an extreme close-up of the eyes in the middle of the danger; (2) one number on screen that counts the danger and pops when it changes; (3) when the danger is noticed, the world drains to blue-grey and only the hero keeps his colour (`drain`); (4) pale ghost copies act out plans before he chooses; (5) slow time at the worst moment while the camera keeps travelling; (6) quick inserts: a hand, a shoe, a paper, an object; (7) deep rooms full of people doing their own thing, blurred in close-ups; (8) after a big moment, one short dry line and a held face; (9) a new small problem about every 10 s, always solved by an odd choice; (10) facts that sound true must BE true, or leave them out.
 - Rig limits: no lip-sync, so other people's lines are short and read by the narrator. Keep hands simple. Check ghost copies never cover the counter.
 - No burned-in captions on long videos; upload is enough. Keep captions for Shorts.
-- Every long video is ONE brand-new story. NO compilations, no reused footage, sets, characters or stories, not from Shorts either ("don't reuse any videos").
-- YouTube only. Horizontal 1920x1080, 30 fps: run the engine WITHOUT VERT. 8 to 10 minutes. One EVERY day (changed 2026-12-27): made from 21:11, posts the next day at 15:00 America/Chicago.
+- Every long video is ONE brand-new story. NO compilations, no reused footage, sets, characters or stories, not from Shorts either ("don't reuse any videos"). Only exception: its own TikTok parts, see the end.
+- The full film goes on YouTube only (parts go on TikTok, see the end). Horizontal 1920x1080, 30 fps: run the engine WITHOUT VERT. 8 to 10 minutes. One EVERY day (changed 2026-12-27): made from 21:11, posts the next day at 15:00 America/Chicago.
 - Everything in PLAYBOOK.md applies (free voice, checks, no approval needed, not made for kids) except what this file changes.
 The Quality bar in PLAYBOOK.md applies in full.
 REAL ANIMATION, like the Shorts: fully drawn 30 frames a second in the engine, never stills, slides, zooms over a picture or held frames. Diana disliked an earlier long video for exactly that. Render time decides the length: about 5 finished frames a second on 2 cores, so 8 minutes is roughly 50 to 70 minutes of rendering plus fixes. Make it shorter before you make it stiffer.
@@ -22,3 +22,13 @@ Post with Buffer (PLAYBOOK step 8), YouTube channel only: metadata.youtube type 
 Record it in used_stories/stories.md under the word LONG.
 
 Voice and hooks (2026-12-27): Fenrir with emotion tags as in PLAYBOOK step 3, and skill/SKILL.md section 1b applies: open on the problem, talk to the viewer as "you", stay in the one lane, no closing question.
+
+## TIKTOK PARTS (Diana, 2026-12-27: "cut them up into parts on my tiktok that you will upload every hour each part")
+This is her one exception to "don't reuse any videos": every long video is also cut into parts for TikTok only. Never on YouTube, never other compilations.
+1. Plan for it while making the film: keep faces and action inside the middle square of the wide picture, and end a chapter on a hook about every 70 to 80 s. Render one master with final sound and no captions or counter near the edges (the example's counter sits at the far left: for the parts, burn the counter only into the YouTube version, or place it inside the middle square).
+2. `python3 /home/claude/voice/parts.py master.mp4 words.json parts --title "NEVER SNEEZE" --parts 7 --hooks hooks.txt [--focus focus.txt]`. Every part must be over 61 s. Seven parts at most: Buffer's free plan holds 10 waiting posts on TikTok and the Shorts need the other three. A film too short for 7 gets fewer parts. hooks.txt = one hook per part, six words at most, no spoilers.
+3. Look at three stills of every part (start, middle, end): face in the square, captions right, part numbers right. Listen check = transcript of each part.
+4. `BRANCH=media-parts ./publish_media.sh parts/part*.mp4`, then per part: upload_asset, and create_post on TIKTOK ONLY (customScheduled, isAiGenerated true). Text: the hook, "Part 2 of 7", then #AIvideos #inthistown #Boofer #fyp #viral.
+5. Times: the same day the long video goes up at 15:00 on YouTube, one part every hour at 15:30, 16:30, 17:30, 18:30, 19:30, 20:30, 21:30. Before scheduling, check with list_posts that TikTok has at most 3 other posts waiting; if there are more, schedule fewer parts from part 1 on and say so. About 16 Buffer calls: never poll.
+6. If the YouTube upload was not scheduled, do not schedule parts. If a part fails a check, fix it before scheduling any, so no number is missing.
+7. The nightly scan compares parts with normal Shorts on TikTok. If after 5 long videos the parts clearly do worse and Shorts lose views too, tell Diana plainly.
