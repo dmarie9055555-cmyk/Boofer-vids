@@ -17,7 +17,7 @@ Pattern: ordinary thing + a clock or a loss + the viewer can picture it happenin
 ## Ranked topics (original; score = everyday 1-5 + stakes 1-5 + giant looks great 1-5)
 Take the highest one that is OPEN, or beat it with a better idea. Mark it USED with the date.
 1. 14 OPEN - Tonight is the one night your shadow can choose to stay with somebody else, and the giant is made of all the shadows that left.
-1b. 14 OPEN (dance trend) - At midnight the giant's music box opens and the whole town must dance until it closes, but tonight somebody broke the lid. Original music only.
+1b. RESERVED for Diana's preview (dance trend) - At midnight the giant's music box opens and the whole town must dance until it closes, but tonight somebody broke the lid. Original music only.
 2. 14 OPEN - Everyone is born holding a string. Never follow yours to the end: the giant puppet maker is still holding the other side.
 3. 13 OPEN - Every candle you blow out goes dark in somebody's house, and the giant lamplighter keeps the bill.
 4. 13 OPEN - The last person awake has to feed him, so the whole town races to fall asleep.

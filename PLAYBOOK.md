@@ -7,6 +7,8 @@ Owner's decisions (2026-12-23, changed 2026-12-27)
 - Every video is based on what is popular NOW (2026-12-27): the subject comes from the top OPEN topic in OUTLIERS.md, which the nightly scan refreshes from competitors on YouTube and TikTok. Use the giant when it makes that topic stronger. Popular means the subject, feeling and pace: the story, characters, title and pictures are always our own.
 - Of each day's five videos, at least three follow the day's strongest trend patterns, and no two of them use the same pattern.
 - Do not ask Diana for permission to change topics, scripts, style, voice settings, posting times or this playbook (2026-12-27). Make the change, then tell her in one line. Still ask before anything that costs money, deletes a posted video, opens or connects an account, or shares private information.
+- Read skill/SKILL.md (boofer-studio) before planning EVERY video, use kit/film5/moves.mjs, run its AAA loop (section 0) and its after-video steps (section 4). It is our living skill: it must get a little better after every video. Where it and an older line here differ, the skill wins.
+- Every video, long or short, is real 30 fps animation. A slideshow or a stiff video is never posted.
 - Study competitors: read COMPETITORS.md, OUTLIERS.md (ranked topics) and RESULTS.md (what worked for us) before writing. The nightly scan keeps the last two fresh.
 - Do not post several versions of the same video: every upload is a different story.
 - Post without asking for approval. Not made for kids (madeForKids false). Every story incredibly different.
@@ -55,4 +57,4 @@ Quality bar (Diana, 2026-12-27: quality first, still aim for five). YouTube does
    Apply the newest fix in RESULTS.md.
 3. Vary the structure too, not only the town: change who narrates, how it opens, funny / scary / sad / sweet, and how it ends. No two videos in a row with the same mood or palette.
 4. Pictures: a new shot about every 2 to 3 seconds, faces that act, something moving in every shot, no empty or half-built sets. Fix the three weakest stills before rendering.
-5. Score hook, story, pictures, voice, sound and ending from 1 to 10. Anything under 8 gets fixed. If it cannot reach 8 in time, use the next empty slot, or do not post and say why.
+5. Run the AAA loop in skill/SKILL.md section 0: every score 9 or 10. If it cannot get there in time, use the next empty slot, or do not post and say why.
