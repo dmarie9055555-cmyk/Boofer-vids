@@ -4,13 +4,14 @@ Owner's decisions (2026-12-23, changed 2026-12-27)
 - QUALITY FIRST, with a goal of FIVE Shorts a day on both networks; see Slots and Quality bar. A missed slot is better than a weak video. Long YouTube videos too: LONG_VIDEOS.md.
 - NO ElevenLabs for anything. The voice is the free local narrator in kit/voice.
 - Never reuse a video, footage or story, and no compilations.
-- Study competitors: read COMPETITORS.md before writing.
+- Study competitors: read COMPETITORS.md, OUTLIERS.md (ranked topics) and RESULTS.md (what worked for us) before writing. The nightly scan keeps the last two fresh.
+- Do not post several versions of the same video: every upload is a different story.
 - Re-check getBestTimeToPostByNetwork weekly.
 - Post without asking for approval. Not made for kids (madeForKids false). Every story incredibly different.
 - If a video fails any check below, do not post it. Skip the slot and tell the owner why. Never post filler or a repeat.
 
 Each video
-1. `bash setup.sh`. Read kit/TOWN_STORY_DIRECTOR.md, COMPETITORS.md, used_stories/stories.md and the posts already scheduled in Metricool (stop if this slot is filled).
+1. `bash setup.sh`. Read kit/TOWN_STORY_DIRECTOR.md, COMPETITORS.md, OUTLIERS.md, RESULTS.md, used_stories/stories.md and the posts already scheduled in Metricool (stop if this slot is filled).
 2. Script. Owner's prompt: "make me a in this world video with a giant villain or giant outstanding character".
    If used_stories/next_ideas.md has owner requests with STATUS: OPEN, the first open one replaces this prompt for that video (one request per run).
    Starts "In this world". One rule, one break, two escalations, a reveal that pays off the opening. About 2,500 characters, spoken length under 2:50 (YouTube Short limit is 3:00).
@@ -20,7 +21,7 @@ Each video
    It is free and has no credits, so re-run it whenever a word is unclear. Read the transcript from step 4 against the script; respell a word that comes out wrong.
 4. Word times: 16 kHz mono v16.wav, then kit asr/long.py.
 5. Build new sets, giant, cast and shots for THIS story. kit/film5 and kit/work5 hold the engine and one finished example (Not My Child): reuse the engine, never its giant, town, shots or music. Vertical needs VERT=1.
-6. Check: stills of every shot (nothing blocking faces, camera not inside objects), single-frame jump scan inside shots, captions clear of faces and of the lowest part of the screen, frame count and duration, about -14 LUFS, speech check of the final mix against the script.
+6. Check: captions never over a face (aim the camera a little lower in close-ups so faces sit above them); stills of every shot (nothing blocking faces, camera not inside objects), single-frame jump scan inside shots, captions clear of faces and of the lowest part of the screen, frame count and duration, about -14 LUFS, speech check of the final mix against the script.
    Known traps: light rays must ramp as the sun leaves view; looping clouds must fade before they wrap; poses must ease, never switch.
    Cover: render one strong still WITHOUT captions (a frightened face and a huge threat, clear sky in the top third), then `python3 /home/claude/voice/cover.py still.png "NEVER YAWN FIRST" cover.jpg YAWN`. Five words at most. Look at it. Open the video itself on an equally strong frame, because many viewers only ever see that.
 7. Encode 1080x1920, 30 fps, H.264 + AAC, yuv420p, faststart, about 3.6 Mbps so the file is under 90 MB. Run `./publish_media.sh file.mp4 cover.jpg` (pushes to the `media` branch) and confirm the printed link returns 200. GitHub releases are not permitted from Claude sessions; do not use them.
@@ -43,7 +44,8 @@ Time and size: aim for 1:45 to 2:20 of narration. Rendering takes roughly 25 min
    More traps (2026-12-26): set the moving group's position BEFORE the shot function runs, or anything placed with world() is wrong on the first frame of a shot or render chunk. Keep trees and tall grass out of the places where people act. The voice can run over 3:00: shorten the gaps and trim the script.
 
 Quality bar (Diana, 2026-12-27: quality first, still aim for five). YouTube does not pay for repetitive or mass-produced videos, so each one must stand alone.
-1. Before the script: write three premises in one line each, pick the strongest and say why. Reject any that sounds like the last ten stories or a competitor's.
+1. Before the script: take the top OPEN topic in OUTLIERS.md plus two fresh premises of your own, one line each, pick the strongest and say why. Reject any that sounds like the last ten stories or a competitor's.
+   Then write THREE different opening hooks (first 2 seconds: words and picture), keep the strongest, and mark the topic USED in OUTLIERS.md.
 2. Read the finished script as a bored viewer. Rewrite until: danger is clear in 2 seconds, no line only repeats another, the hero wants something, the twist is surprising and fair, the last line makes people comment.
 3. Vary the structure too, not only the town: change who narrates, how it opens, funny / scary / sad / sweet, and how it ends. No two videos in a row with the same mood or palette.
 4. Pictures: a new shot about every 2 to 3 seconds, faces that act, something moving in every shot, no empty or half-built sets. Fix the three weakest stills before rendering.
