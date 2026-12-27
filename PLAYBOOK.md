@@ -4,6 +4,8 @@ Owner's decisions (2026-12-23, changed 2026-12-27)
 - QUALITY FIRST, with a goal of FIVE Shorts a day on both networks; see Slots and Quality bar. A missed slot is better than a weak video. Long YouTube videos too: LONG_VIDEOS.md.
 - NO ElevenLabs for anything. The voice is the free local narrator in kit/voice.
 - Never reuse a video, footage or story, and no compilations.
+- Every video is based on what is popular NOW (2026-12-27): the subject comes from the top OPEN topic in OUTLIERS.md, which the nightly scan refreshes from competitors on YouTube and TikTok. Use the giant when it makes that topic stronger. Popular means the subject, feeling and pace: the story, characters, title and pictures are always our own.
+- Of each day's five videos, at least three follow the day's strongest trend patterns, and no two of them use the same pattern.
 - Study competitors: read COMPETITORS.md, OUTLIERS.md (ranked topics) and RESULTS.md (what worked for us) before writing. The nightly scan keeps the last two fresh.
 - Do not post several versions of the same video: every upload is a different story.
 - Post without asking for approval. Not made for kids (madeForKids false). Every story incredibly different.
