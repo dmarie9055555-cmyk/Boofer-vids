@@ -48,6 +48,12 @@ def style(V,mood):
     F=V['am_fenrir'];p,t=MOOD[mood][:2];v=F*0
     v[...,128:]=F[...,128:]*(1-sum(p.values()))+sum(V[k][...,128:]*w for k,w in p.items())
     v[...,:128]=F[...,:128]*(1-sum(t.values()))+sum(V[k][...,:128]*w for k,w in t.items());return v
+def edges(x,sr):
+    """Cut the silence around a line but never its first or last sound (the library's own trim swallowed first words)."""
+    h=sr//200;e=np.array([np.sqrt((x[i:i+h]**2).mean()) for i in range(0,len(x)-h,h)]);k=np.where(e>e.max()*.012)[0]
+    x=x[max(0,k[0]*h-sr*40//1000):k[-1]*h+sr*70//1000].copy()
+    n=int(.22*sr);r=lambda a:np.sqrt((a[np.abs(a)>.01]**2).mean()+1e-9);b=np.clip(.8*r(x)/r(x[:n]),1,1.7)   # lift a weak first word
+    x[:2*n]*=np.interp(np.arange(len(x[:2*n])),[0,n,2*n],[b,b,1]);return x
 def main(src,out):
     from kokoro_onnx import Kokoro
     k=Kokoro(H+'/kokoro.onnx',H+'/voices.bin');V=np.load(H+'/voices.bin');sr=24000
@@ -76,7 +82,7 @@ def main(src,out):
             for s in L:
                 s=s.strip()
                 if not re.search(r'\w',s):continue
-                x,sr=k.create(s,voice=S[mood],speed=sp*(1+R.uniform(-.025,.025)),lang='en-us');x=np.asarray(x,float)
+                x,sr=k.create(s,voice=S[mood],speed=sp*(1+R.uniform(-.025,.025)),lang='en-us',trim=False);x=edges(np.asarray(x,float),sr)
                 x=x/(np.sqrt((x[np.abs(x)>.01]**2).mean())+1e-9)*.10*g*(1+R.uniform(-.04,.04))
                 n=min(160,len(x)//2);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n);A.append(x);sil(gap*R.uniform(.8,1.25))
         sil(.16)

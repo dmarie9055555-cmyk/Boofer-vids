@@ -1,4 +1,4 @@
-# boofer-studio (living skill, version 2, 2026-12-27)
+# boofer-studio (living skill, version 3, 2026-12-27)
 How to make Boofer videos, learned from what is popular and from our own results. Separate from Diana's own skills (roblox-in-this-town, town-story-director): never edit those. The real copy is this folder; every run reads it before planning and improves it after posting.
 Learn technique, never copy: pace, camera moves, acting timing, title shape and structure are fair to learn. A competitor's clips, characters, stories, titles, music, logos or thumbnails are not. No known characters (superheroes, games, films).
 
@@ -32,6 +32,20 @@ Source: a clip she sent (@decodingyt677). His own numbers, not checked by us: a 
 5. End when the story ends. No closing question, no "comment below", no "follow for more", no moral. This replaces any older rule about ending on a question.
 6. ONE LANE for the whole channel: an ordinary thing the viewer does or feels (yawning, blinking, sleeping, a song in your head, a knock, a shadow, brushing your teeth) becomes dangerous in this town, usually through a mistake everyone makes. At home or in your own body is strongest. Every topic must pass this, long videos too. New story, giant, place and look every time; same lane.
 7. Two numbers judge a Short: "viewed vs swiped away" (aim 75% or more; the first second) and "average percentage viewed" (aim 79% or more; the rest). Write them in LOG.md when known. Low first number: fix frame 1 and line 1. Low second number: find the drop and cut that kind of moment.
+
+## 1c. Hit against flop, same idea (watched through vidIQ on 2026-12-27; an AI's written description, not our own eyes)
+Hit: "You Can Only Love Someone With the SAME First Letter" 9.5M (2:58). Hit: "If You Have The SAME Nickname" 4.9M in 2 days (2:52). Flop: "if your name shares ONE letter" 1.5K after 10 days (2:09). Channels may differ, so channel size may matter too. Look, narrator, hard cuts and captions were nearly the same. The clear differences were in the story:
+- PAY IT OFF. Both hits finish the story, with a twist and then a warm or funny payoff. The flop stops on a clever idea, before anything happens. Never end on a cliffhanger or "part 2".
+- PLANT THE TWIST. The 9.5M hit shows its answer three times in passing (a keychain, a slip of the tongue, a zoo visit) before the reveal. Plant two or three clues, each on screen, none explained.
+- The rule is one breath long and simple enough to test on yourself at once.
+- After the rule, 20 to 30 s of quick funny proof: four or five townspeople living with it, each a new gag. Then the hero, who has it worst.
+- The hero tries and fails about three times, each try sillier or sadder. No day-by-day list ("Monday I... Tuesday I..."); it drags.
+- A smug rival or a cheat gives people someone to root against.
+- About two thirds in, a new question turns the story.
+- Seven or so places in three minutes, hard cuts on the ends of sentences, shots mostly 2 to 5 s, background people always moving. Pop-ins with overshoot, sudden 180 degree turns to camera, objects that drop in or change on a word, with a sound on each.
+- Name tags float over the heads; captions are one to three words.
+- Their cameras mostly stand still. Ours move: keep that.
+Ours is the danger lane, so use this story shape with danger as the rule. Never use their rules, names or scenes.
 
 ## 2. The moves (kit/film5/moves.mjs) - use them instead of inventing new ones each time
 - `react(t, delay)` the head snaps first, the body follows about 5 frames later. Bystanders use different delays, never in sync.
@@ -70,8 +84,8 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 4. The nightly scan studies the day's most popular Shorts AND long videos and adds one technique worth trying to `Try next` below, with its source.
 5. It also adds views and watch time beside each line in LOG.md. When three or more videos point the same way, change a target or rule HERE, raise the version, and note the evidence and date in Changes.
 6. Never raise a rule from one video. Never let this file pass 200 lines: merge or cut the least useful line first.
-7. Analyze competitors the way the clip in 1b teaches: compare hits with flops FROM THE SAME CHANNEL (same voice, style and audience), so the difference is the reason. Every night take one channel in turn, about 5 of its best and 5 of its weakest Shorts between 2 days and 3 months old. Compare first line, first picture, topic, length, title shape and ending. Write the one difference that repeats most to COMPETITORS.md with the numbers, and test it in the next day's videos. If a vidIQ connector is available in the session, use it for outliers, stats and transcripts (stop at its free limit, never buy credits); otherwise use titles, views, pictures and search. Read transcripts for structure only; never reuse their lines.
-8. Honest limits: runs read titles, views, chapters and pictures of competitors, and measure our own files. They cannot watch competitors' videos play. When Diana sends a clip, read it frame by frame and add what it teaches.
+7. Analyze competitors the way the clip in 1b teaches: compare hits with flops FROM THE SAME CHANNEL (same voice, style and audience), so the difference is the reason. Every night take one channel in turn, about 5 of its best and 5 of its weakest Shorts between 2 days and 3 months old. Compare first line, first picture, topic, length, title shape and ending. Write the one difference that repeats most to COMPETITORS.md with the numbers, and test it in the next day's videos. If a vidIQ connector is available in the session, use it for outliers, stats and transcripts (free plan: 150 credits a month plus a small daily claim. Claim daily credits first, then spend at most 5 a night, or 10 every second night: a transcript is 5, a watched Short is 10. Keep 20 in reserve; never buy credits, start a trial or upgrade); otherwise use titles, views, pictures and search. Read transcripts for structure only; never reuse their lines.
+8. Honest limits: runs read titles, views, chapters and pictures of competitors, and measure our own files. They cannot play competitors' videos themselves; vidIQ can describe one when credits allow. When Diana sends a clip, read it frame by frame and add what it teaches.
 
 ## Try next (untested ideas from popular videos; move to a rule or delete after trying)
 - A counter on screen for the whole long video (trial 2 of 5, wave 3 of 4). Source: Sky Trials, elemental tsunamis.
@@ -79,5 +93,6 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 - A before and after split on the cover. Source: POOR to RICH.
 
 ## Changes
+- v3, 2026-12-27: section 1c, two hits and a flop compared; vidIQ joined the nightly study.
 - v2, 2026-12-27: Diana's rules: Fenrir with emotions; first second and last second (1b); one lane; no closing question.
 - v1, 2026-12-27: first version, from measured hits, tonight's scan of YouTube and TikTok, and our first nine videos.
