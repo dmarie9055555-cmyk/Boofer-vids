@@ -1,6 +1,6 @@
 # Long YouTube videos (Diana, 2026-12-27)
 - Every long video is ONE brand-new story. NO compilations, no reused footage, sets, characters or stories, not from Shorts either ("don't reuse any videos").
-- YouTube only. Horizontal 1920x1080, 30 fps: run the engine WITHOUT VERT. 8 to 10 minutes. Two a week: posts Wednesday and Saturday 15:00 America/Chicago.
+- YouTube only. Horizontal 1920x1080, 30 fps: run the engine WITHOUT VERT. 8 to 10 minutes. One EVERY day (changed 2026-12-27): made from 21:11, posts the next day at 15:00 America/Chicago.
 - Everything in PLAYBOOK.md applies (free voice, checks, no approval needed, not made for kids) except what this file changes.
 The Quality bar in PLAYBOOK.md applies in full.
 Story: "In this world" rule in the first 5 seconds, then five or six chapters, each about 90 seconds, each ending on a new question or a worse problem. Two or three characters with a real relationship, a midpoint that changes what the rule means, a twist that pays off the opening, a quiet last scene. About 9,500 to 11,000 characters.
