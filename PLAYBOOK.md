@@ -47,6 +47,7 @@ Quality bar (Diana, 2026-12-27: quality first, still aim for five). YouTube does
 1. Before the script: take the top OPEN topic in OUTLIERS.md plus two fresh premises of your own, one line each, pick the strongest and say why. Reject any that sounds like the last ten stories or a competitor's.
    Then write THREE different opening hooks (first 2 seconds: words and picture), keep the strongest, and mark the topic USED in OUTLIERS.md.
 2. Read the finished script as a bored viewer. Rewrite until: danger is clear in 2 seconds, no line only repeats another, the hero wants something, the twist is surprising and fair, the last line makes people comment.
+   Apply the newest fix in RESULTS.md.
 3. Vary the structure too, not only the town: change who narrates, how it opens, funny / scary / sad / sweet, and how it ends. No two videos in a row with the same mood or palette.
 4. Pictures: a new shot about every 2 to 3 seconds, faces that act, something moving in every shot, no empty or half-built sets. Fix the three weakest stills before rendering.
 5. Score hook, story, pictures, voice, sound and ending from 1 to 10. Anything under 8 gets fixed. If it cannot reach 8 in time, use the next empty slot, or do not post and say why.

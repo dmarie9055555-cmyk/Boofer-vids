@@ -13,5 +13,13 @@ Views are what the public page or Metricool shows on that date. 24h = first chec
 | 2026-12-23 | Never Wave Back | YouTube / TikTok | 1.4K / 25 (12-27) | |
 Typical boofer Short: 1.4K. Too few videos to be sure of anything yet.
 
+## Watch time: where people leave
+For each video checked, add a line: title, length, average seconds watched, share watched to the end (Metricool; write "not available" if empty). Exact second-by-second drop-off is not available there, so do not claim it.
+- Under 3 seconds on average: the hook failed. Next video: clearer danger in the first picture and fewer words before the rule.
+- Leaves by the middle: too slow. Next video: cut 15 seconds, raise the danger sooner.
+- Watched most of it but few views: the title or cover failed. Next video: a more personal title.
+Write ONE fix for the next video here, dated. The video run must apply the newest fix and say in stories.md that it did.
+Newest fix: (none yet, waiting for the first watch-time figures)
+
 ## Lessons (change only with evidence from three or more videos)
 - Early hint: danger to "you" beats danger to a character. Test it with two more spooky, personal rules.
