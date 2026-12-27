@@ -1,4 +1,4 @@
-# boofer-studio (living skill, version 1, 2026-12-27)
+# boofer-studio (living skill, version 2, 2026-12-27)
 How to make Boofer videos, learned from what is popular and from our own results. Separate from Diana's own skills (roblox-in-this-town, town-story-director): never edit those. The real copy is this folder; every run reads it before planning and improves it after posting.
 Learn technique, never copy: pace, camera moves, acting timing, title shape and structure are fair to learn. A competitor's clips, characters, stories, titles, music, logos or thumbnails are not. No known characters (superheroes, games, films).
 
@@ -18,10 +18,20 @@ At most five passes. If a pass improves nothing, rebuild that shot in a differen
 | Shot sizes | half wide or full with the place and its people, a third medium, 10 to 15% close-ups for the key reaction | one face again and again |
 | People | two or more in 40 to 60% of shots, doing what the place is for | dead places, extras cheering at the lens |
 | Faces | personality face by default (bored, smug, calm), shock only at turning points | shock all the time |
-| Voice | 3.5 to 4.7 words a second, no gap over 0.8 s, median pitch 170 to 213 Hz | flat, slow |
+| Voice | Fenrir with emotion tags (PLAYBOOK step 3), 3.3 to 4.7 words a second, clear emotion changes, no gap over 0.8 s | flat, slow, one mood, robotic high pitch |
 | Colour | one colour world per place, saturation about 0.45 to 0.75 | grey, or everything neon |
 | Length | 56 to 180 s, median about 100 s | - |
 | Sound | about -14 to -16 LUFS, never silent, an effect on every visible event | - |
+
+## 1b. First second and last second (Diana asked for this on 2026-12-27, from a creator who compared hits and flops)
+Source: a clip she sent (@decodingyt677). His own numbers, not checked by us: a dead Short lost 30 points of viewers in two seconds; after these changes one went from about 1,200 to 338,000 views. His sample is 16 videos, so treat it as strong advice, not a law.
+1. Frame 1 IS the problem: the danger has already started and a face shows it. Never the calm moment before. Check frame 1 alone, small, with no sound: would a stranger ask "what is happening to them?"
+2. The first line puts the viewer inside: "you", something they have done or felt. Never open on a character's name.
+3. Nothing sits still. Plan the camera sentence by sentence: every sentence gets its own shot or a clear new action, and is acted out, not illustrated.
+4. Cut every line that only explains. If nothing happens on screen during a line, delete the line.
+5. End when the story ends. No closing question, no "comment below", no "follow for more", no moral. This replaces any older rule about ending on a question.
+6. ONE LANE for the whole channel: an ordinary thing the viewer does or feels (yawning, blinking, sleeping, a song in your head, a knock, a shadow, brushing your teeth) becomes dangerous in this town, usually through a mistake everyone makes. At home or in your own body is strongest. Every topic must pass this, long videos too. New story, giant, place and look every time; same lane.
+7. Two numbers judge a Short: "viewed vs swiped away" (aim 75% or more; the first second) and "average percentage viewed" (aim 79% or more; the rest). Write them in LOG.md when known. Low first number: fix frame 1 and line 1. Low second number: find the drop and cut that kind of moment.
 
 ## 2. The moves (kit/film5/moves.mjs) - use them instead of inventing new ones each time
 - `react(t, delay)` the head snaps first, the body follows about 5 frames later. Bystanders use different delays, never in sync.
@@ -48,7 +58,7 @@ At most five passes. If a pass improves nothing, rebuild that shot in a differen
 | The Last Guardian | 2.2M | 14 min | born different between two sides |
 | The SKY Trials | 1.5M, a first long video | 11.5 min | numbered trials, a dark secret, a cycle that continues |
 Five engines to rotate, never two days running: LADDER (level up, zero to top), TRIALS (numbered rounds, each harder), SIEGE (waves plus a clock, build and defend), SECRET (hidden face, power or truth with a deadline), MANY WORLDS (five or six brand-new mini stories with one hidden link; all new footage, since Diana wants nothing reused).
-Shape for 10 minutes: 0:00 danger or prize in one line, then a flash of the wildest moment. A visible counter or goal on screen (trial 2 of 5, wave 3, level 7). A new problem every 45 to 75 s. A small group: hero, funny friend, rival. A joke at least once a minute. Midpoint flips what the goal means. The last round breaks the pattern. End on a cost and a question.
+Shape for 10 minutes: 0:00 danger or prize in one line, then a flash of the wildest moment. A visible counter or goal on screen (trial 2 of 5, wave 3, level 7). A new problem every 45 to 75 s. A small group: hero, funny friend, rival. A joke at least once a minute. Midpoint flips what the goal means. The last round breaks the pattern. End on the cost, the moment the story ends; no question to the viewer.
 Titles: 2 to 7 words, plain and huge ("POOR to RICH" shape), one or two words in capitals. Cover: before and after, or tiny hero against huge threat, faces screaming, bright background.
 
 Animation style that is popular in both (learn it, draw our own): full-body comedy in wide shots, fast pose-to-pose acting with a small overshoot, big readable faces, a camera that travels through real places like a player, crowds with their own business, sudden scale jumps, and a dance or victory move as a payoff.
@@ -60,7 +70,8 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 4. The nightly scan studies the day's most popular Shorts AND long videos and adds one technique worth trying to `Try next` below, with its source.
 5. It also adds views and watch time beside each line in LOG.md. When three or more videos point the same way, change a target or rule HERE, raise the version, and note the evidence and date in Changes.
 6. Never raise a rule from one video. Never let this file pass 200 lines: merge or cut the least useful line first.
-7. Honest limits: runs read titles, views, chapters and pictures of competitors, and measure our own files. They cannot watch competitors' videos play. When Diana sends a clip, read it frame by frame and add what it teaches.
+7. Analyze competitors the way the clip in 1b teaches: compare hits with flops FROM THE SAME CHANNEL (same voice, style and audience), so the difference is the reason. Every night take one channel in turn, about 5 of its best and 5 of its weakest Shorts between 2 days and 3 months old. Compare first line, first picture, topic, length, title shape and ending. Write the one difference that repeats most to COMPETITORS.md with the numbers, and test it in the next day's videos. If a vidIQ connector is available in the session, use it for outliers, stats and transcripts (stop at its free limit, never buy credits); otherwise use titles, views, pictures and search. Read transcripts for structure only; never reuse their lines.
+8. Honest limits: runs read titles, views, chapters and pictures of competitors, and measure our own files. They cannot watch competitors' videos play. When Diana sends a clip, read it frame by frame and add what it teaches.
 
 ## Try next (untested ideas from popular videos; move to a rule or delete after trying)
 - A counter on screen for the whole long video (trial 2 of 5, wave 3 of 4). Source: Sky Trials, elemental tsunamis.
@@ -68,4 +79,5 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 - A before and after split on the cover. Source: POOR to RICH.
 
 ## Changes
+- v2, 2026-12-27: Diana's rules: Fenrir with emotions; first second and last second (1b); one lane; no closing question.
 - v1, 2026-12-27: first version, from measured hits, tonight's scan of YouTube and TikTok, and our first nine videos.

@@ -11,3 +11,5 @@ File: must be under 90 MB, so about 1.2 Mbps video at 8 to 10 minutes (x264 pres
 Publish: `BRANCH=media-long ./publish_media.sh film.mp4 cover.jpg`
 Post with Buffer (PLAYBOOK step 8), YouTube channel only: metadata.youtube type regularVideo, categoryId "1", privacy public, madeForKids false. Must be under 15 minutes. Title under 70 characters, a rule or a threat, one capital word, no #shorts. Description: two-line hook, then chapter times starting at 0:00, then #AIvideos #inthistown #Boofer.
 Record it in used_stories/stories.md under the word LONG.
+
+Voice and hooks (2026-12-27): Fenrir with emotion tags as in PLAYBOOK step 3, and skill/SKILL.md section 1b applies: open on the problem, talk to the viewer as "you", stay in the one lane, no closing question.

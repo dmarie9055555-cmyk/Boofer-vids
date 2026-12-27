@@ -1,4 +1,6 @@
 # Outliers and ranked topics - LAST SCAN: 2026-12-27
+
+LANE CHECK (2026-12-27): only pick or add topics that fit skill/SKILL.md 1b point 6: an ordinary thing the viewer really does or feels that turns dangerous. Rank those first; reshape a popular topic until it fits, or skip it.
 The nightly scan keeps this file current. An outlier is a Short with at least 3x its own channel's typical (median) views.
 
 ## Outliers seen

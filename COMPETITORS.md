@@ -1,5 +1,6 @@
 # Competitor study (YouTube, signed-out browser) - LAST CHECKED: 2026-12-27
 Learn the pattern. Never copy a title, story, character, town or thumbnail.
+NIGHTLY SCAN: also do steps 4, 5 and 7 of section 4 in skill/SKILL.md (one new technique, views in the log, hits against flops from one channel), and keep topics inside the lane in section 1b.
 | Channel | Subscribers | Strongest Shorts seen | What works |
 |---|---|---|---|
 | TeamDeam | 1.08M | "If Your Name Is INSIDE Her Name..." 13M in 9 days (2:53 long), 8.8M, 5.8M | Rules about the viewer's own name, crush, age. People test it on themselves |
@@ -24,7 +25,7 @@ Popular on BOTH apps right now: dancing, giants and monsters, everyday things tu
 3. A personal stake by second 10: someone the hero loves breaks the rule, or the hero has until tonight.
 4. Length is not the lever: 0:49 and 2:53 both went huge. Cut anything that does not raise the danger.
 5. The cover and first frame show one frightened face and one huge threat.
-6. End on a question viewers answer about themselves.
+6. End the moment the story ends (Diana's rule, 2026-12-27; no closing question).
 
 ## Original premises to start from (check used_stories first; strike through when used)
 - Never yawn first: something on the hill has not slept in a thousand years.
