@@ -27,7 +27,7 @@ USE: start from a gift everybody has, then make the hero's gift the dangerous or
 
 ## Ranked topics (original; score = everyday 1-5 + stakes 1-5 + giant looks great 1-5)
 Take the highest one that is OPEN, or beat it with a better idea. Mark it USED with the date.
-0a. 15 OPEN - Everyone gets a guardian as big as the danger they will face one day. Everybody's fits in a pocket. Mine has not stopped growing.
+0a. 15 USED 2026-12-27 (12:00) - Everyone gets a guardian as big as the danger they will face one day. Everybody's fits in a pocket. Mine has not stopped growing.
 0b. 14 OPEN - Everyone gets one gift at seven, and one gift is banned: tonight my little sister got it.
 1. 14 OPEN - Tonight is the one night your shadow can choose to stay with somebody else, and the giant is made of all the shadows that left.
 1b. RESERVED for Diana's preview (dance trend) - At midnight the giant's music box opens and the whole town must dance until it closes, but tonight somebody broke the lid. Original music only.
