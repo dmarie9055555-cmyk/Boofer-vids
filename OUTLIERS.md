@@ -40,3 +40,4 @@ Take the highest one that is OPEN, or beat it with a better idea. Mark it USED w
 0. 15 USED 2026-12-27 (10:00) - Five-second rule: whatever stays on the floor for five seconds belongs to the giant puppy under the town.
 0b. 13 OPEN - Every time you say "five more minutes" in bed, somebody else gets those minutes, and the giant clockmaker sells them.
 RESERVED for Diana's preview: Never yawn first (the Sleepless). Do not use it unless she asks.
+0c. 15 USED 2026-12-27 (14:00) - If your foot sticks out of the blanket at night, the giant takes you.
