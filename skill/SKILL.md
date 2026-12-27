@@ -1,4 +1,4 @@
-# boofer-studio (living skill, version 3, 2026-12-27)
+# boofer-studio (living skill, version 4, 2026-12-27)
 How to make Boofer videos, learned from what is popular and from our own results. Separate from Diana's own skills (roblox-in-this-town, town-story-director): never edit those. The real copy is this folder; every run reads it before planning and improves it after posting.
 Learn technique, never copy: pace, camera moves, acting timing, title shape and structure are fair to learn. A competitor's clips, characters, stories, titles, music, logos or thumbnails are not. No known characters (superheroes, games, films).
 
@@ -94,6 +94,7 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 - A before and after split on the cover. Source: POOR to RICH.
 
 ## Changes
+- v4, 2026-12-27: long videos have their own ink comic look (LONG_VIDEOS.md, LOOK), learned frame by frame from a clip Diana sent; Boofer is their hero.
 - v3, 2026-12-27: section 1c, two hits and a flop compared; our own free Radar runs the nightly study.
 - v2, 2026-12-27: Diana's rules: Fenrir with emotions; first second and last second (1b); one lane; no closing question.
 - v1, 2026-12-27: first version, from measured hits, tonight's scan of YouTube and TikTok, and our first nine videos.

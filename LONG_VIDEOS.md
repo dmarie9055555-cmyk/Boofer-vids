@@ -1,4 +1,13 @@
 # Long YouTube videos (Diana, 2026-12-27)
+## LOOK: ink comic style (Diana's choice, 2026-12-27; long videos only, Shorts keep the blocky look)
+She sent a clip and asked for long videos to look like it. We learned its technique and built our own version. Never use its characters, school, story, glasses-wearing hero, eye counter or lines.
+- Engine: kit/film5/ink.mjs (`inkOn`, `ink`, `drain`, `Toon`, `boofer`). kit/film5/ink_example.mjs is a finished 14 s example (library, "ten sounds"), its sound is ink_example_mix.py. Reuse the tools, never that library, story or shots; ink_example was a preview and is not to be posted or repeated.
+- Hero: Boofer himself, as on the channel picture: brown skin, dark twists, green headphones, black hoodie with green strings. He is the hero of EVERY long video. The narrator says "you".
+- Ink outlines, two flat tones with a hard shadow edge, soft coloured shadows (violet, never grey), calm world colours so Boofer's green stands out. Walls, ceilings and beams must not cast shadows (cast:0) or the room goes dark.
+- Measured in the clip (2:03): 61 cuts, half the shots under 1.6 s, a quarter over 2.2 s, longest 7.8 s, true 30 fps, average saturation .28, brightness .61, about 2.8 words a second, -14.7 LUFS.
+- Its moves, to use all through: (1) open on an extreme close-up of the eyes in the middle of the danger; (2) one number on screen that counts the danger and pops when it changes; (3) when the danger is noticed, the world drains to blue-grey and only the hero keeps his colour (`drain`); (4) pale ghost copies act out plans before he chooses; (5) slow time at the worst moment while the camera keeps travelling; (6) quick inserts: a hand, a shoe, a paper, an object; (7) deep rooms full of people doing their own thing, blurred in close-ups; (8) after a big moment, one short dry line and a held face; (9) a new small problem about every 10 s, always solved by an odd choice; (10) facts that sound true must BE true, or leave them out.
+- Rig limits: no lip-sync, so other people's lines are short and read by the narrator. Keep hands simple. Check ghost copies never cover the counter.
+- No burned-in captions on long videos; upload is enough. Keep captions for Shorts.
 - Every long video is ONE brand-new story. NO compilations, no reused footage, sets, characters or stories, not from Shorts either ("don't reuse any videos").
 - YouTube only. Horizontal 1920x1080, 30 fps: run the engine WITHOUT VERT. 8 to 10 minutes. One EVERY day (changed 2026-12-27): made from 21:11, posts the next day at 15:00 America/Chicago.
 - Everything in PLAYBOOK.md applies (free voice, checks, no approval needed, not made for kids) except what this file changes.
