@@ -84,8 +84,8 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 4. The nightly scan studies the day's most popular Shorts AND long videos and adds one technique worth trying to `Try next` below, with its source.
 5. It also adds views and watch time beside each line in LOG.md. When three or more videos point the same way, change a target or rule HERE, raise the version, and note the evidence and date in Changes.
 6. Never raise a rule from one video. Never let this file pass 200 lines: merge or cut the least useful line first.
-7. Analyze competitors the way the clip in 1b teaches: compare hits with flops FROM THE SAME CHANNEL (same voice, style and audience), so the difference is the reason. Every night take one channel in turn, about 5 of its best and 5 of its weakest Shorts between 2 days and 3 months old. Compare first line, first picture, topic, length, title shape and ending. Write the one difference that repeats most to COMPETITORS.md with the numbers, and test it in the next day's videos. If a vidIQ connector is available in the session, use it for outliers, stats and transcripts (free plan: 150 credits a month plus a small daily claim. Claim daily credits first, then spend at most 5 a night, or 10 every second night: a transcript is 5, a watched Short is 10. Keep 20 in reserve; never buy credits, start a trial or upgrade); otherwise use titles, views, pictures and search. Read transcripts for structure only; never reuse their lines.
-8. Honest limits: runs read titles, views, chapters and pictures of competitors, and measure our own files. They cannot play competitors' videos themselves; vidIQ can describe one when credits allow. When Diana sends a clip, read it frame by frame and add what it teaches.
+7. Analyze competitors the way the clip in 1b teaches: compare hits with flops FROM THE SAME CHANNEL (same voice, style and audience), so the difference is the reason. Every night take one channel in turn, about 5 of its best and 5 of its weakest Shorts between 2 days and 3 months old. Compare first line, first picture, topic, length, title shape and ending. Write the one difference that repeats most to COMPETITORS.md with the numbers, and test it in the next day's videos. Do it with our own free Radar (kit/RADAR.md). No vidIQ and no paid tools: Diana's rule. Read transcripts for structure only; never reuse their lines.
+8. Honest limits: runs read titles, views, chapters and pictures of competitors, and measure our own files. Say plainly when a video could only be read, not watched. When Diana sends a clip, read it frame by frame and add what it teaches.
 
 ## Try next (untested ideas from popular videos; move to a rule or delete after trying)
 - A counter on screen for the whole long video (trial 2 of 5, wave 3 of 4). Source: Sky Trials, elemental tsunamis.
@@ -93,6 +93,6 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 - A before and after split on the cover. Source: POOR to RICH.
 
 ## Changes
-- v3, 2026-12-27: section 1c, two hits and a flop compared; vidIQ joined the nightly study.
+- v3, 2026-12-27: section 1c, two hits and a flop compared; our own free Radar runs the nightly study.
 - v2, 2026-12-27: Diana's rules: Fenrir with emotions; first second and last second (1b); one lane; no closing question.
 - v1, 2026-12-27: first version, from measured hits, tonight's scan of YouTube and TikTok, and our first nine videos.
