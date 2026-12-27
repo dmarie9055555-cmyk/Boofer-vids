@@ -44,7 +44,12 @@ Each video
    Tested 2026-12-27: upload from the media branch and drafts on both channels.
 9. Add the story to used_stories/stories.md, commit and push to main.
 
-   BUFFER LIMIT FOUND 2026-12-27: Buffer refused a second YouTube post on the same day ("maximum number of posts YouTube allows in a day (1)"). TikTok accepted a second one. Until Diana decides, check this first: when YouTube already has a post that day, YouTube cannot take another through Buffer. Say so to her; do not use another app or buy anything.
+   YOUTUBE ROUTE (Diana, 2026-12-27: use vidIQ for YouTube posting; her words: "do it, don't need my permission"). TikTok: always Buffer. YouTube: vidIQ first, Buffer when vidIQ has none left.
+   vidIQ free plan: 3 YouTube uploads a day, counted when uploaded, reset at midnight Pacific (2:00 AM Central). Buffer free: 1 YouTube Short per 24 hours. Together 4 a day; the fifth goes to TikTok only: record it in stories.md under "YouTube waiting" and upload it on the next day that has a free place. No plan upgrade, no credits: posting to YouTube costs 0, and never accept vidIQ's paid caption or pause edits.
+   vidIQ steps: vidiq_video_upload (url = raw GitHub link with the commit id) -> uploadId. vidiq_social_post_draft_create: destinations [{platform YOUTUBE, platformAccountId UC_N47S39xgNz4JzxV_0CM7A, title, categoryId 1, privacyStatus public}], media [{type video, id uploadId}], publishAt with the Chicago offset, text = description plus hashtags; it must say ready true and credits 0. vidiq_social_post_publish with postId and revision (Diana gave her go-ahead for every video that passes all checks). vidiq_social_post_status until completed; keep the YouTube link. A second publish of the same post is never needed.
+   vidIQ has no made-for-kids setting: the channel default in YouTube Studio must be "not made for kids" (Diana was asked to set it on 2026-12-27; not confirmed). The slot check must look at stories.md too, because vidIQ posts are not in Buffer.
+   First three posted this way on 2026-12-27: Shadow 18:00 (AsU7voUQygo), Guardian 20:00 (iH71gKc7o6k), Foot 22:00 (h5UupM-ZGCY).
+   vidIQ is still NOT used for studying competitors or anything that costs credits.
 
 Slots (America/Chicago), same time on both networks: 10:00, 12:00, 14:00, 16:00, 18:00. Runs start 23:41, 03:41, 07:41, 11:41, 15:41.
 Each run takes the EARLIEST empty slot that is at least 2 hours away (the 23:41 run looks at the next day). Normally that is 23:41 -> next day 10:00, 03:41 -> 12:00, 07:41 -> 14:00, 11:41 -> 16:00, 15:41 -> 18:00. Fill one slot per run.
