@@ -1,7 +1,7 @@
 # Running boofervids (TikTok) and the YouTube channel
 
 Owner's decisions (2026-12-23, changed 2026-12-27)
-- Four Shorts a day (she asked for 4 to 5) on both networks; see Slots. Long YouTube videos too: LONG_VIDEOS.md.
+- QUALITY FIRST, with a goal of FIVE Shorts a day on both networks; see Slots and Quality bar. A missed slot is better than a weak video. Long YouTube videos too: LONG_VIDEOS.md.
 - NO ElevenLabs for anything. The voice is the free local narrator in kit/voice.
 - Never reuse a video, footage or story, and no compilations.
 - Study competitors: read COMPETITORS.md before writing.
@@ -32,7 +32,8 @@ Each video
    Metricool copies the file to its own storage (media in the reply starts with static.metricool.com). Check that, then confirm both with getScheduledPosts.
 9. Add the story to used_stories/stories.md, commit and push to main.
 
-Slots (America/Chicago): run 03:41 -> 10:00 both. Run 07:41 -> TikTok 12:00, YouTube 13:00. Run 11:41 -> 16:00 both. Run 15:41 -> 18:00 both.
+Slots (America/Chicago), same time on both networks: 10:00, 12:00, 14:00, 16:00, 18:00. Runs start 23:41, 03:41, 07:41, 11:41, 15:41.
+Each run takes the EARLIEST empty slot that is at least 2 hours away (the 23:41 run looks at the next day). Normally that is 23:41 -> next day 10:00, 03:41 -> 12:00, 07:41 -> 14:00, 11:41 -> 16:00, 15:41 -> 18:00. Fill one slot per run.
 If the slot time has passed when the video is ready, use the next strong hour the same day (up to 20:00, and not a time another post already has). Later than that, keep it for the next day's 10:00 and say so.
 Before pushing to main, run `git pull --rebase`, because runs can overlap. Before starting, check getScheduledPosts so that a slot never gets two videos. Ignore the item titled TEST DRAFT.
 
@@ -40,3 +41,10 @@ Tested 2026-12-23: setup.sh from empty, push to this repository, Metricool impor
 
 Time and size: aim for 1:45 to 2:20 of narration. Rendering takes roughly 25 minutes on 2 cores. Render in chunks in the background and keep the session working until it is done.
    More traps (2026-12-26): set the moving group's position BEFORE the shot function runs, or anything placed with world() is wrong on the first frame of a shot or render chunk. Keep trees and tall grass out of the places where people act. The voice can run over 3:00: shorten the gaps and trim the script.
+
+Quality bar (Diana, 2026-12-27: quality first, still aim for five). YouTube does not pay for repetitive or mass-produced videos, so each one must stand alone.
+1. Before the script: write three premises in one line each, pick the strongest and say why. Reject any that sounds like the last ten stories or a competitor's.
+2. Read the finished script as a bored viewer. Rewrite until: danger is clear in 2 seconds, no line only repeats another, the hero wants something, the twist is surprising and fair, the last line makes people comment.
+3. Vary the structure too, not only the town: change who narrates, how it opens, funny / scary / sad / sweet, and how it ends. No two videos in a row with the same mood or palette.
+4. Pictures: a new shot about every 2 to 3 seconds, faces that act, something moving in every shot, no empty or half-built sets. Fix the three weakest stills before rendering.
+5. Score hook, story, pictures, voice, sound and ending from 1 to 10. Anything under 8 gets fixed. If it cannot reach 8 in time, use the next empty slot, or do not post and say why.
