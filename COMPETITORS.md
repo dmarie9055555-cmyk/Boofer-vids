@@ -1,4 +1,5 @@
 # Competitor study (YouTube, signed-out browser) - LAST CHECKED: 2026-12-27
+**TOP CREATORS ONLY (Diana, 2026-12-27): study only channels with 500K+ subscribers that make this kind of Roblox story. Do not study, rank or take ideas from smaller channels, even when one of their videos blew up.** Current list: TeamDeam (youtube.com/@TeamDeam), studby (@studby), Ryex (@RyexRBLX, not @Ryex, which is somebody else). Add another only after checking its subscriber count and that it makes these stories.
 Learn the pattern. Never copy a title, story, character, town or thumbnail.
 NIGHTLY SCAN: follow kit/RADAR.md. Also do steps 4, 5 and 7 of section 4 in skill/SKILL.md (one new technique, views in the log, hits against flops from one channel), and keep topics inside the lane in section 1b.
 | Channel | Subscribers | Strongest Shorts seen | What works |
@@ -6,8 +7,6 @@ NIGHTLY SCAN: follow kit/RADAR.md. Also do steps 4, 5 and 7 of section 4 in skil
 | TeamDeam | 1.08M | "If Your Name Is INSIDE Her Name..." 13M in 9 days (2:53 long), 8.8M, 5.8M | Rules about the viewer's own name, crush, age. People test it on themselves |
 | studby | 855K | "Kevin" 18M, "Bullet's Names" 13M, "Zombies" 10M, "9 Lives" 9.3M | Same orange-hooded hero every time, two-word titles, one emoji |
 | Ryex | 771K | "voice in their head" 16M, "SMART is banned" 15M, "HALLOWEEN is dangerous" 15M, "NEVER go outside" 13M, "MOVING is deadly" 11M | "In This World, [everyday thing] is deadly/banned". One capital word. Same red-haired hero. Terrified face plus big monster |
-| FriendBob | 28.6K | Recent uploads 2K to 47K | Many videos a day, softer cosy rules, lower views |
-| In This Town | 19.4K | "You Forget Everything When You Turn 12" 2.9M (0:49 long), 788K, 636K, 471K | Rule plus a personal stake (my mom, my sister, midnight tonight) |
 Seen: all of Ryex by views; the latest 48 or so of the others. boofer that day: 34 subscribers, 1.2K to 2.8K views a Short; best was the washer folklore horror (2.8K).
 
 ## TikTok competitors (found by web search 2026-12-27; TikTok hides video lists from signed-out visitors, so check with web search and public trend pages)

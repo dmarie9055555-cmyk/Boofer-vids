@@ -6,18 +6,29 @@ The nightly scan keeps this file current. An outlier is a Short with at least 3x
 ## Outliers seen
 | Short | Channel | Views | Times typical | Why it broke out |
 |---|---|---|---|---|
-| You Forget Everything When You Turn 12 | In This Town | 2.9M | 57x (typical 51K) | A birthday every kid knows, a deadline tonight, losing yourself |
 | If Your Name Is INSIDE Her Name | TeamDeam | 13M | 24x (typical 539K) | Viewer tests it on their own name |
-| It's Illegal to Finish a... | In This Town | 788K | 15x | The title breaks its own rule, so people must look |
-| A kid with no power is sent beyond the wall | In This Town | 636K | 12x | Unfair rule, one small hero |
 | EVERYONE has a voice in their head | Ryex | 16M | 7x (typical 2.15M) | Everybody already has one |
 | SMART is banned / HALLOWEEN is dangerous | Ryex | 15M each | 7x | One ordinary thing turned into danger |
 Pattern: ordinary thing + a clock or a loss + the viewer can picture it happening to them.
 
 | we live on a giant's head / monster dances to save us | @talesbyyoshi (TikTok) | 3.0M / 2.2M | up to 79x on a trend page | Dance, giant, a reason to watch to the end |
 
+## What wins at the top creators (2026-12-27, Ryex and studby, latest 48 Shorts each; types judged from titles)
+| Idea type | Winners (2x+) | Typical score |
+|---|---|---|
+| POWER: everyone has a gift, pet, protector, extra life | 9 of 16 | 2.3x |
+| DANGER: an ordinary thing is deadly or banned | 9 of 22 | 1.2x, but 7x at its best |
+| MIND: thoughts, dreams, memory | 2 of 8 | 1.1x |
+| HOME: living in a strange place | 4 of 15 | 0.9x |
+| CREATURE: just a monster | 5 of 15 | 0.6x, but the single biggest hit (11.6x) |
+| RULE: money, contracts, lists | 1 of 13 | 0.5x |
+NAME and LOVE did best of all but have only 2 or 3 videos: a hint, not proof. Newest videos are still growing, so this leans against the latest topics.
+USE: start from a gift everybody has, then make the hero's gift the dangerous or banned one, and tie it to someone they love. A plain monster or a money rule needs a much stronger reason.
+
 ## Ranked topics (original; score = everyday 1-5 + stakes 1-5 + giant looks great 1-5)
 Take the highest one that is OPEN, or beat it with a better idea. Mark it USED with the date.
+0a. 15 OPEN - Everyone gets a guardian as big as the danger they will face one day. Everybody's fits in a pocket. Mine has not stopped growing.
+0b. 14 OPEN - Everyone gets one gift at seven, and one gift is banned: tonight my little sister got it.
 1. 14 OPEN - Tonight is the one night your shadow can choose to stay with somebody else, and the giant is made of all the shadows that left.
 1b. RESERVED for Diana's preview (dance trend) - At midnight the giant's music box opens and the whole town must dance until it closes, but tonight somebody broke the lid. Original music only.
 2. 14 OPEN - Everyone is born holding a string. Never follow yours to the end: the giant puppet maker is still holding the other side.
