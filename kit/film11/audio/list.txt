@@ -1,0 +1,55 @@
+0 0.00 1.12 0
+1 1.12 0.96 press snooze
+2 2.08 1.28 a giant
+3 3.36 0.96 closer to
+4 4.32 1.04 and the clock
+5 5.36 2.00 counts how
+6 7.36 2.00 So people
+7 9.36 2.24 The baker's
+8 11.60 2.08 The twins
+9 13.68 2.32 and my grandma
+10 16.00 2.48 Because last
+11 18.48 2.16 In the
+12 20.64 2.32 All they
+13 22.96 1.92 Most people
+14 24.88 1.04 I have
+15 25.92 1.92 I really
+16 27.84 1.68 So this
+17 29.52 1.50 and I pressed
+18 31.02 0.74 31.02
+19 31.76 1.52 I looked
+20 33.28 1.52 Standing in
+21 34.80 1.86 It always
+22 36.66 1.34 36.660000000000004
+23 38.00 1.76 Nobody knows
+24 39.76 1.60 So I put
+25 41.36 1.28 I put the
+26 42.64 1.92 And I went
+27 44.56 1.55 I woke
+28 46.11 1.04 Pressing it
+29 47.15 0.72 One
+30 47.87 2.08 So the whole
+31 49.95 1.28 The band
+32 51.23 1.39 Grandma threw
+33 52.62 0.61 And it worked
+34 53.23 1.68 My alarm rang
+35 54.91 1.36 But the goat
+36 56.27 0.96 Zero
+37 57.23 1.12 Everything went
+38 58.35 1.36 The giant leaned
+39 59.71 1.68 and a huge
+40 61.39 1.32 I closed
+41 62.71 1.16 62.71
+42 63.87 1.84 And this
+43 65.71 1.04 Get up
+44 66.75 1.12 It was my
+45 67.87 1.20 She said
+46 69.07 1.04 You're thirty-four
+47 70.11 1.28 So nobody
+48 71.39 0.88 They just
+49 72.27 2.32 That town
+50 74.59 2.16 You've been
+51 76.75 2.08 I told
+52 78.83 0.96 Then I walked
+53 79.79 1.84 and the crossing
+54 81.63 3.27 He was

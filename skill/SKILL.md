@@ -91,7 +91,7 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 - (tried once on 2026-12-27 in the shadow story, wait for views) The danger ties TWO people together (you and your sister, your best friend), not one person alone. Source: Radar on TeamDeam, 2026-12-27.
 - A counter on screen for the whole long video (trial 2 of 5, wave 3 of 4). Source: Sky Trials, elemental tsunamis.
 - The whole town dances as the danger, not as decoration. Source: @talesbyyoshi, ChekenStories. (Trend fading on TikTok by 2026-12-27: low priority.)
-- A limit that visibly runs down in the world (steps, doors, tries left), so the viewer counts along. Source: titles of Baseplate and Gneef hits, scan of 2026-12-27; not watched.
+- (tried once on 2026-12-28 in the snooze story, wait for views) A limit that visibly runs down in the world (steps, doors, tries left), so the viewer counts along. Source: titles of Baseplate and Gneef hits, scan of 2026-12-27; not watched.
 - The narrator is hiding who he is: say "we" honestly, plant two clues on screen, reveal at about 45%. Source: our shadow story, 2026-12-27; wait for views.
 - A before and after split on the cover. Source: POOR to RICH.
 
