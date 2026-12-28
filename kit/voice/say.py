@@ -3,26 +3,29 @@ Usage: python3 say.py script.txt voice.mp3        speak it (a script with no moo
        python3 say.py --tag script.txt tagged.txt only add the emotion tags, then read and correct them by hand
 A tag in [brackets] sets the emotion until the next one. A blank line = a paragraph pause.
 Unknown tags stop the run, so a tag is never read aloud.
-How it acts: the tone of the voice always stays Fenrir, but each emotion borrows the melody and timing of another
-stock voice (last 128 numbers of the style), so he really changes pitch, pace and energy instead of only speed."""
-import sys,re,os,subprocess,numpy as np,soundfile as sf
+2026-12-27 rebuild, after Diana said the narration sounded low quality. The old chain raised his pitch 10%, spoke up to
+1.5x, mixed up to half of other voices into him, read every sentence alone, then distorted and echoed the result.
+Now: his own pitch and tone, sentences of one mood read together, better pronunciation (misaki), clean finish, and every
+line is transcribed and recorded again if a word is wrong. Do not bring back pitch shifting, tanh or echo.
+Env: VOICE (default am_fenrir), PACE (default 1.06), MIX (how much melody a mood borrows, default .35)."""
+import sys,re,os,glob,difflib,subprocess,numpy as np,soundfile as sf
 H=os.path.dirname(os.path.abspath(__file__))
-RATE=float(os.environ.get('RATE','1.10'))   # small lift only: a big one is what made the old narrator sound like a robot
-#          melody from (weights)              tone from            speed gain gap
+PACE=float(os.environ.get('PACE','1.06'));VOICE=os.environ.get('VOICE','am_fenrir');MIX=float(os.environ.get('MIX','.35'))
+#          melody borrowed from (weights, times MIX)  speed gain
 MOOD=dict(
- normal  =(dict(),                            {},                  1.20,1.00,.16),
- excited =(dict(am_eric=.45,af_jessica=.30),  {},                  1.27,1.16,.10),
- happy   =(dict(am_eric=.35,af_sky=.25),      {},                  1.22,1.08,.12),
- scared  =(dict(af_sky=.45,af_jessica=.15),   dict(af_nicole=.12), 1.30,0.92,.14),
- panic   =(dict(af_jessica=.45,am_santa=.15), {},                  1.38,1.22,.07),
- whispers=(dict(af_nicole=.50),               dict(af_nicole=.45), 1.22,0.55,.26),
- sad     =(dict(af_nicole=.30,am_onyx=.25),   dict(af_nicole=.12), 1.08,0.78,.30),
- angry   =(dict(am_santa=.35),                {},                  1.22,1.28,.12),
- serious =(dict(bm_lewis=.50),                {},                  1.10,0.95,.26),
- shocked =(dict(af_sky=.30,am_eric=.30),      {},                  1.12,1.05,.32),
- funny   =(dict(bm_fable=.35,am_eric=.20),    {},                  1.20,1.04,.16),
- slow    =(dict(bm_lewis=.25),                {},                  1.00,0.95,.28),
- fast    =(dict(am_eric=.30),                 {},                  1.38,1.05,.06))
+ normal  =(dict(),                           1.12,1.00),
+ excited =(dict(am_eric=.45,af_jessica=.30), 1.18,1.05),
+ happy   =(dict(am_eric=.35,af_sky=.25),     1.15,1.02),
+ scared  =(dict(af_sky=.45,af_jessica=.15),  1.12,0.95),
+ panic   =(dict(af_jessica=.45,am_santa=.15),1.24,1.08),
+ whispers=(dict(af_nicole=.50),              1.04,0.82),
+ sad     =(dict(af_nicole=.30,am_onyx=.25),  1.02,0.90),
+ angry   =(dict(am_santa=.35),               1.12,1.08),
+ serious =(dict(bm_lewis=.50),               1.04,1.00),
+ shocked =(dict(af_sky=.30,am_eric=.30),     1.06,1.00),
+ funny   =(dict(bm_fable=.35,am_eric=.20),   1.12,1.00),
+ slow    =(dict(bm_lewis=.25),               0.98,0.96),
+ fast    =(dict(am_eric=.30),                1.24,1.00))
 PAUSE={'pause':.35,'long pause':.75,'beat':.18}
 SENT=r'.+?(?:[.!?…]+["”’\']*(?=\s|$)|$)'
 RULES=[('whispers',r'\b(whisper\w*|shh+|quietly|hush)\b'),
@@ -45,24 +48,51 @@ def autotag(t):
         out.append(o.strip())
     return '\n\n'.join(out)
 def style(V,mood):
-    F=V['am_fenrir'];p,t=MOOD[mood][:2];v=F*0
-    v[...,128:]=F[...,128:]*(1-sum(p.values()))+sum(V[k][...,128:]*w for k,w in p.items())
-    v[...,:128]=F[...,:128]*(1-sum(t.values()))+sum(V[k][...,:128]*w for k,w in t.items());return v
-def edges(x,sr):
-    """Cut the silence around a line but never its first or last sound (the library's own trim swallowed first words)."""
-    h=sr//200;e=np.array([np.sqrt((x[i:i+h]**2).mean()) for i in range(0,len(x)-h,h)]);k=np.where(e>e.max()*.012)[0]
-    x=x[max(0,k[0]*h-sr*40//1000):k[-1]*h+sr*70//1000].copy()
-    n=int(.22*sr);r=lambda a:np.sqrt((a[np.abs(a)>.01]**2).mean()+1e-9);b=np.clip(.8*r(x)/r(x[:n]),1,1.7)   # lift a weak first word
-    x[:2*n]*=np.interp(np.arange(len(x[:2*n])),[0,n,2*n],[b,b,1]);return x
+    """The tone (first 128 numbers) is always his own; a mood only bends the melody (last 128) a little."""
+    p={k:w*MIX for k,w in MOOD[mood][0].items()};v=V[VOICE].copy()
+    v[...,128:]=v[...,128:]*(1-sum(p.values()))+sum(V[k][...,128:]*w for k,w in p.items());return v
+def words(t):return re.sub(r"[^a-z0-9' ]",' ',re.sub(r'\[[^\]]*\]',' ',t).lower().replace('\u2019',"'")).split()
+def listener():
+    """Speech checker from kit/asr. Without it the lines are not checked, and that is said out loud."""
+    d=glob.glob(os.path.join(H,'..','asr','sherpa-onnx-nemo-parakeet*/'))
+    if not d:print('NOTE: no speech checker found, lines were NOT checked');return None
+    import sherpa_onnx
+    from scipy.signal import resample_poly
+    d=d[0];r=sherpa_onnx.OfflineRecognizer.from_transducer(encoder=d+'encoder.int8.onnx',decoder=d+'decoder.int8.onnx',joiner=d+'joiner.int8.onnx',tokens=d+'tokens.txt',num_threads=2,model_type='nemo_transducer')
+    def hear(x):
+        q=r.create_stream();q.accept_waveform(16000,resample_poly(np.pad(x,4800),2,3).astype('float32'));r.decode_stream(q);return words(q.result.text)
+    return hear
+def wrong(a,b):return 0 if ''.join(a)==''.join(b) else sum(max(i2-i1,j2-j1) for t,i1,i2,j1,j2 in difflib.SequenceMatcher(None,a,b,autojunk=False).get_opcodes() if t!='equal')
+def trim(x,g):
+    """Cut the silence around a line, never its first or last sound, and set its level."""
+    h=120;e=np.array([np.sqrt((x[i:i+h]**2).mean()) for i in range(0,len(x)-h,h)]);k=np.where(e>e.max()*.012)[0]
+    x=x[max(0,k[0]*h-960):k[-1]*h+2400].copy();x*=.1*g/(np.sqrt((x[np.abs(x)>.01]**2).mean())+1e-9)
+    x[:120]*=np.linspace(0,1,120);x[-480:]*=np.linspace(1,0,480);return x
 def main(src,out):
     from kokoro_onnx import Kokoro
+    from misaki import en
     k=Kokoro(H+'/kokoro.onnx',H+'/voices.bin');V=np.load(H+'/voices.bin');sr=24000
+    g2p=en.G2P(trf=False,british=False,fallback=lambda t:(k.tokenizer.phonemize(t.text,'en-us'),2));hear=listener()
     txt=open(src,encoding='utf-8').read()
     tags=[t.strip().lower() for t in re.findall(r'\[([^\]]+)\]',txt)]
     bad=[t for t in tags if t not in MOOD and t not in PAUSE]
     if bad:sys.exit(f'Unknown tags {bad}. Use: {", ".join([*MOOD,*PAUSE])}')
     if not any(t in MOOD for t in tags):txt=autotag(txt);print('Auto-tagged:\n'+txt)
-    mood='normal';A=[];S={m:style(V,m) for m in MOOD};sil=lambda s:A.append(np.zeros(int(s*sr)));R=np.random.RandomState(len(txt))
+    S={m:style(V,m) for m in MOOD};S0=V[VOICE];A=[];sil=lambda s:A.append(np.zeros(int(s*sr)));mood='normal';again=0;left=[]
+    def raw(s,st,sp):return np.asarray(k.create(g2p(s)[0],voice=st,speed=sp,is_phonemes=True,trim=False)[0],float)
+    def line(s):
+        nonlocal again
+        _,sp,g=MOOD[mood];sp*=PACE;join=lambda f,v:np.concatenate([np.concatenate([trim(raw(p,v,f),g),np.zeros(2400)]) for p in re.findall(SENT,s) if re.search(r'\w',p)])
+        best=None
+        for i,make in enumerate([lambda:trim(raw(s,S[mood],sp),g),lambda:trim(raw(s,S[mood],sp*.94),g),lambda:trim(raw(s,S0,sp*.94),g),lambda:join(sp*.94,S[mood]),lambda:join(sp*.88,S0)]):
+            x=make()
+            if hear is None:return x
+            n=wrong(words(s),hear(x))
+            if best is None or n<best[0]:best=(n,x)
+            if n==0:break
+            again+=1
+        if best[0]:left.append(s)
+        return best[1]
     for para in re.split(r'\n\s*\n',txt.strip()):
         for part in re.split(r'(\[[^\]]+\])',para.replace('\n',' ')):
             part=part.strip()
@@ -72,25 +102,22 @@ def main(src,out):
                 if t in PAUSE:sil(PAUSE[t])
                 else:mood=t
                 continue
-            _,_,sp,g,gap=MOOD[mood];c='';L=[]
-            for s in re.findall(SENT,part):          # very short sentences stay together so they flow
-                c+=s
-                if len(c.strip())>=22:L.append(c);c=''
-            if c.strip():
-                if L and len(c.strip())<12:L[-1]+=c
-                else:L.append(c)
-            for s in L:
+            L=[]
+            for s in re.findall(SENT,part):          # sentences of one mood are read together, so they flow like speech
                 s=s.strip()
                 if not re.search(r'\w',s):continue
-                x,sr=k.create(s,voice=S[mood],speed=sp*(1+R.uniform(-.025,.025)),lang='en-us',trim=False);x=edges(np.asarray(x,float),sr)
-                x=x/(np.sqrt((x[np.abs(x)>.01]**2).mean())+1e-9)*.10*g*(1+R.uniform(-.04,.04))
-                n=min(160,len(x)//2);x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n);A.append(x);sil(gap*R.uniform(.8,1.25))
-        sil(.16)
-    y=np.concatenate(A)*1.6;sf.write(out+'.wav',np.tanh(y)*.9,sr)
-    # warm, close-microphone finish: a little body, softer s sounds, gentle levelling, and a trace of room so it is not sterile
-    af=f'asetrate={int(sr*RATE)},aresample=48000,highpass=f=70,equalizer=f=170:t=q:w=1:g=1.8,equalizer=f=3200:t=q:w=1.2:g=1.2,deesser=i=0.25,acompressor=threshold=0.2:ratio=1.8:attack=12:release=160,aecho=1:0.9:11|23|37:0.05|0.035|0.02,loudnorm=I=-16:TP=-1.5:LRA=14'
-    subprocess.run(['ffmpeg','-v','error','-y','-i',out+'.wav','-af',af,'-ar','48000','-b:a','192k',out],check=True);os.remove(out+'.wav')
-    print(f'{out}: {len(y)/sr/RATE:.1f}s')
+                if L and len(L[-1])+len(s)<170:L[-1]+=' '+s
+                else:L.append(s)
+            for s in L:A.append(line(s));sil(.08)
+        sil(.2)
+    y=np.concatenate(A);y*=.9/np.abs(y).max();sf.write(out+'.wav',y,sr,subtype='FLOAT')
+    # gentle levelling only; the two-step loudnorm keeps one steady gain for the whole reading
+    af='aresample=48000,highpass=f=60,acompressor=threshold=0.18:ratio=2:attack=15:release=180'
+    r=subprocess.run(['ffmpeg','-hide_banner','-i',out+'.wav','-af',af+',ebur128','-f','null','-'],capture_output=True,text=True).stderr
+    gain=-16-float(re.findall(r'I:\s+(-?[\d.]+) LUFS',r)[-1])
+    subprocess.run(['ffmpeg','-v','error','-y','-i',out+'.wav','-af',f'{af},volume={gain:.2f}dB,alimiter=limit=0.84:level=false','-ar','48000','-b:a','256k',out],check=True);os.remove(out+'.wav')
+    print(f'{out}: {len(y)/sr:.1f}s, {len(words(txt))/(len(y)/sr):.2f} words a second, {again} lines recorded again')
+    if left:print('STILL WRONG, reword these lines:\n  '+'\n  '.join(left))
 if __name__=='__main__':
     if sys.argv[1]=='--tag':
         t=autotag(re.sub(r'\[[^\]]+\]\s*','',open(sys.argv[2],encoding='utf-8').read()));open(sys.argv[3],'w').write(t+'\n');print(t)

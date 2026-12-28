@@ -18,7 +18,7 @@ At most five passes. If a pass improves nothing, rebuild that shot in a differen
 | Shot sizes | half wide or full with the place and its people, a third medium, 10 to 15% close-ups for the key reaction | one face again and again |
 | People | two or more in 40 to 60% of shots, doing what the place is for | dead places, extras cheering at the lens |
 | Faces | personality face by default (bored, smug, calm), shock only at turning points | shock all the time |
-| Voice | Fenrir with emotion tags (PLAYBOOK step 3), 3.3 to 4.7 words a second, clear emotion changes, no gap over 0.8 s | flat, slow, one mood, robotic high pitch |
+| Voice | Fenrir with emotion tags (PLAYBOOK step 3), 3.3 to 4.7 words a second, clear emotion changes, no gap over 0.8 s | flat, slow, one mood, robotic high pitch, rushed or sped-up speech, echo |
 | Colour | one colour world per place, saturation about 0.45 to 0.75 | grey, or everything neon |
 | Length | 56 to 180 s, median about 100 s | - |
 | Sound | about -14 to -16 LUFS, never silent, an effect on every visible event | - |
