@@ -51,7 +51,7 @@ OUR numbers agree with B: our best Short on YouTube is a night creature with a r
 Take the highest one that is OPEN, or beat it with a better idea. Mark it USED with the date. The first five each use a different pattern, so taking them in order keeps a day's five videos apart.
 1. 15 USED 2026-12-28 (10:00) [D ordinary thing] - If your stomach growls, he growls back: he thinks you are calling him. Today it happens to me in the quietest room in school. (Daylight; scary and funny.)
 2. 15 USED 2026-12-28 (12:00) [A limit] - Every time you press snooze, he takes one step closer to your bed. I found out how many steps are left. (Dawn colours; must not look like the foot story: no lifted roofs, no blankets.)
-3. 14 OPEN [C tied together] - When you fall, the person you love most gets the bruise. My mom has started limping, and the giant has just picked ME up.
+3. 14 USED 2026-12-28 (14:00) [C tied together] - When you fall, the person you love most gets the bruise. My mom has started limping, and the giant has just picked ME up.
 4. 14 OPEN [B nightly monster] - The last person awake has to feed him, so the whole town races to fall asleep. Tonight my little sister can't. (Keep far from the reserved yawning idea; no game of reasons or excuses, that is Ryex's.)
 5. 14 OPEN [E gift] - Everyone gets one gift at seven, and one gift is banned: tonight my little sister got it.
 6. 14 OPEN [C tied together] - Everyone is born holding a string. Never follow yours to the end: the giant puppet maker is still holding the other side. (No love story, no chains.)

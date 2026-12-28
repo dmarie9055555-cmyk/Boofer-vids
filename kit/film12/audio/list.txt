@@ -1,0 +1,63 @@
+0 0.00 0.56 0
+1 0.56 0.80 when you fall
+2 1.36 0.88 don't feel
+3 2.24 0.96 The person
+4 3.20 0.96 you most
+5 4.16 1.28 That's me
+6 5.44 1.84 And my daughter
+7 7.28 0.96 So our whole
+8 8.24 0.96 made of
+9 9.20 1.60 When the baker
+10 10.80 1.68 his wife yells
+11 12.48 1.92 The mayor
+12 14.40 2.32 and we all
+13 16.72 1.12 It was his
+14 17.84 1.76 She asked me
+15 19.60 1.20 I said, no
+16 20.80 1.04 Then she built
+17 21.84 1.04 Then a bigger
+18 22.88 1.14 Then she found
+19 24.02 0.46 24.02
+20 24.48 0.80 She was fine
+21 25.28 2.16 But her
+22 27.44 0.72 The next
+23 28.16 1.60 the giant came
+24 29.76 1.68 A cactus
+25 31.44 1.28 hopping on
+26 32.72 2.00 Every time
+27 34.72 1.36 He felt it
+28 36.08 2.08 That only
+29 38.16 1.12 Not even
+30 39.28 1.20 Then he grabbed
+31 40.48 1.44 He held her
+32 41.92 1.76 If he dropped
+33 43.68 1.08 I wouldn't
+34 44.76 1.12 But she wasn't
+35 45.88 1.20 She was looking
+36 47.08 1.04 Something was
+37 48.12 1.04 Her skateboard
+38 49.16 1.02 So she jumped
+39 50.18 0.58 50.18
+40 50.76 0.56 Ow
+41 51.32 0.88 She ran
+42 52.20 0.96 and pulled
+43 53.16 1.76 The giant started
+44 54.92 1.76 Nobody had
+45 56.68 1.50 So my daughter
+46 58.18 1.06 58.18
+47 59.24 1.15 With her whole
+48 60.39 0.64 60.39
+49 61.03 0.56 61.03
+50 61.59 0.93 61.59
+51 62.52 1.20 Everybody looked
+52 63.72 1.12 Then she did
+53 64.84 1.44 She said
+54 66.28 1.92 I said, don't
+55 68.20 0.88 So the whole town
+56 69.08 0.83 69.08
+57 69.91 1.57 69.91
+58 71.48 0.64 On his way
+59 72.12 1.84 he stubbed
+60 73.96 1.52 He didn't feel
+61 75.48 1.68 But my
+62 77.16 3.44 Now she
