@@ -21,7 +21,7 @@ Each video
    Follow "First second and last second" in skill/SKILL.md section 1b.
    Starts "In this world" (or "In this town"), and the first line says "you". One rule, one break, two escalations, a reveal that pays off the opening. About 2,500 characters, spoken length under 2:50 (YouTube Short limit is 3:00).
    Must differ from EVERY used story in all of: giant's body and nature, world and setting, rule, hero, reason for the rule, twist, ending, colour palette and opening shot. If it can be described as an earlier story with parts swapped, start again. Original characters only.
-3. Voice: FENRIR with emotion tags (Diana's choice, 2026-12-27: the old narrator sounded too much like AI). Never switch back to am_michael.
+3. Voice: the DEEPER narrator, am_adam, already the default in say.py, with emotion tags (Diana picked it by ear on 2026-12-28 over Fenrir; same free local tool). She also said: no apps for narration (no ElevenLabs, vidIQ voiceover or any other service). Never switch back to am_michael or am_fenrir.
    Rebuilt 2026-12-27 because Diana said the narration sounded low quality: the old chain raised his pitch, rushed him, mixed in other voices, distorted and echoed. NEVER add pitch shifting (asetrate), distortion or echo, and leave PACE and MIX at their defaults: if a story runs long, cut words instead of speeding him up. say.py now transcribes every line and records it again if a word is wrong; reword any line it lists as STILL WRONG.
    Tag every script by reading it, sentence by sentence: what does the narrator FEEL here? Tags: normal excited happy scared panic whispers sad angry serious shocked funny slow fast, plus [beat] [pause] [long pause]. `python3 /home/claude/voice/say.py --tag script.txt tagged.txt` gives a first draft; correct it by meaning. Then `python3 /home/claude/voice/say.py tagged.txt voice.mp3`.
    Change the emotion every one to three sentences, always for a reason. Contrast makes it human: whisper right before a panic, funny right before a serious line. Never leave a whole paragraph on one tag, and use normal for a third of the lines at most. [whispers] for one or two lines in a video, [panic] only at the peaks.
@@ -51,6 +51,8 @@ Each video
    vidIQ has no made-for-kids setting: the channel default in YouTube Studio must be "not made for kids" (Diana was asked to set it on 2026-12-27; not confirmed). The slot check must look at stories.md too, because vidIQ posts are not in Buffer.
    First three posted this way on 2026-12-27: Shadow 18:00 (AsU7voUQygo), Guardian 20:00 (iH71gKc7o6k), Foot 22:00 (h5UupM-ZGCY).
    vidIQ is still NOT used for studying competitors or anything that costs credits.
+
+Double down on a winner (Diana, 2026-12-28, from a clip about a page that jumps on what works): when RESULTS.md shows one of our videos at 3 times typical views or more, the next free slot gets a NEW story with the same kind of hook and feeling, before any other topic. New rule, characters, world and twist: never a remake.
 
 Slots (America/Chicago), same time on both networks: 10:00, 12:00, 14:00, 16:00, 18:00. Runs start 23:41, 03:41, 07:41, 11:41, 15:41.
 Each run takes the EARLIEST empty slot that is at least 2 hours away (the 23:41 run looks at the next day). Normally that is 23:41 -> next day 10:00, 03:41 -> 12:00, 07:41 -> 14:00, 11:41 -> 16:00, 15:41 -> 18:00. Fill one slot per run.

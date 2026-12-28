@@ -26,7 +26,7 @@ Publish: `BRANCH=media-long ./publish_media.sh film.mp4 cover.jpg`
 Post with Buffer (PLAYBOOK step 8), YouTube channel only: metadata.youtube type regularVideo, categoryId "1", privacy public, madeForKids false. Must be under 15 minutes. Title under 70 characters, a rule or a threat, one capital word, no #shorts. Description: two-line hook, then chapter times starting at 0:00, then #AIvideos #inthistown #Boofer.
 Record it in used_stories/stories.md under the word LONG.
 
-Voice and hooks (2026-12-27): Fenrir with emotion tags as in PLAYBOOK step 3, and skill/SKILL.md section 1b applies: open on the problem, talk to the viewer as "you", stay in the one lane, no closing question.
+Voice and hooks (2026-12-27): the deeper narrator (am_adam) with emotion tags as in PLAYBOOK step 3, and skill/SKILL.md section 1b applies: open on the problem, talk to the viewer as "you", stay in the one lane, no closing question.
 
 ## TIKTOK PARTS (Diana, 2026-12-27: "cut them up into parts on my tiktok that you will upload every hour each part")
 This is her one exception to "don't reuse any videos": every long video is also cut into parts for TikTok only. Never on YouTube, never other compilations.

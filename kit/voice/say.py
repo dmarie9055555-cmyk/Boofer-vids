@@ -1,4 +1,4 @@
-"""Free narrator: Fenrir (Kokoro, runs locally, no account, no credits). Replaces ElevenLabs.
+"""Free narrator: Adam, the deeper voice Diana picked on 2026-12-28 (Kokoro am_adam; not the ElevenLabs Adam, runs locally, no account, no credits). Replaces ElevenLabs.
 Usage: python3 say.py script.txt voice.mp3        speak it (a script with no mood tags is auto-tagged first)
        python3 say.py --tag script.txt tagged.txt only add the emotion tags, then read and correct them by hand
 A tag in [brackets] sets the emotion until the next one. A blank line = a paragraph pause.
@@ -7,10 +7,10 @@ Unknown tags stop the run, so a tag is never read aloud.
 1.5x, mixed up to half of other voices into him, read every sentence alone, then distorted and echoed the result.
 Now: his own pitch and tone, sentences of one mood read together, better pronunciation (misaki), clean finish, and every
 line is transcribed and recorded again if a word is wrong. Do not bring back pitch shifting, tanh or echo.
-Env: VOICE (default am_fenrir), PACE (default 1.06), MIX (how much melody a mood borrows, default .35)."""
+Env: VOICE (default am_adam), PACE (default 1.06), MIX (how much melody a mood borrows, default .35)."""
 import sys,re,os,glob,difflib,subprocess,numpy as np,soundfile as sf
 H=os.path.dirname(os.path.abspath(__file__))
-PACE=float(os.environ.get('PACE','1.06'));VOICE=os.environ.get('VOICE','am_fenrir');MIX=float(os.environ.get('MIX','.35'))
+PACE=float(os.environ.get('PACE','1.06'));VOICE=os.environ.get('VOICE','am_adam');MIX=float(os.environ.get('MIX','.35'))
 #          melody borrowed from (weights, times MIX)  speed gain
 MOOD=dict(
  normal  =(dict(),                           1.12,1.00),
