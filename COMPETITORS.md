@@ -1,5 +1,5 @@
-# Competitor study (YouTube, signed-out browser) - LAST CHECKED: 2026-12-27
-**TOP CREATORS ONLY (Diana, 2026-12-27): study only channels with 500K+ subscribers that make this kind of Roblox story. Do not study, rank or take ideas from smaller channels, even when one of their videos blew up.** Current list: TeamDeam (youtube.com/@TeamDeam), studby (@studby), Ryex (@RyexRBLX, not @Ryex, which is somebody else). Add another only after checking its subscriber count and that it makes these stories.
+# Competitor study (YouTube and TikTok) - LAST CHECKED: 2026-12-27, 22:30 run (web search and public stats pages; no browser in that run)
+**TOP CREATORS ONLY (Diana, 2026-12-27): study only channels with 500K+ subscribers that make this kind of Roblox story. Do not study, rank or take ideas from smaller channels, even when one of their videos blew up.** Current list: TeamDeam (youtube.com/@TeamDeam), studby (@studby), Ryex (@RyexRBLX, not @Ryex, which is somebody else). Added 2026-12-27 (22:30), all above 500K on public stats pages: Gneef, PetersGang, GreenBroRants, Baseplate. Add another only after checking its subscriber count and that it makes these stories.
 Learn the pattern. Never copy a title, story, character, town or thumbnail.
 NIGHTLY SCAN: follow kit/RADAR.md. Also do steps 4, 5 and 7 of section 4 in skill/SKILL.md (one new technique, views in the log, hits against flops from one channel), and keep topics inside the lane in section 1b.
 | Channel | Subscribers | Strongest Shorts seen | What works |
@@ -7,7 +7,14 @@ NIGHTLY SCAN: follow kit/RADAR.md. Also do steps 4, 5 and 7 of section 4 in skil
 | TeamDeam | 1.08M | "If Your Name Is INSIDE Her Name..." 13M in 9 days (2:53 long), 8.8M, 5.8M | Rules about the viewer's own name, crush, age. People test it on themselves |
 | studby | 855K | "Kevin" 18M, "Bullet's Names" 13M, "Zombies" 10M, "9 Lives" 9.3M | Same orange-hooded hero every time, two-word titles, one emoji |
 | Ryex | 771K | "voice in their head" 16M, "SMART is banned" 15M, "HALLOWEEN is dangerous" 15M, "NEVER go outside" 13M, "MOVING is deadly" 11M | "In This World, [everyday thing] is deadly/banned". One capital word. Same red-haired hero. Terrified face plus big monster |
-Seen: all of Ryex by views; the latest 48 or so of the others. boofer that day: 34 subscribers, 1.2K to 2.8K views a Short; best was the washer folklore horror (2.8K).
+| Gneef | 2.4M to 2.5M | Knocker that copies your voice 31.4M; "old souls" over 17M | One simple law for everybody, short titles; average about 5.1M a video |
+| PetersGang (Peter) | about 1.8M | angel boys and demon girls over 9M; saying names is illegal, almost 4M | Two sides, or an ordinary act forbidden; 90 to 100 seconds |
+| GreenBroRants | about 1.55M | living alphabet 24.9M, town on a puzzle cube 20.8M, must paint to get things 10.2M | A strange place or object everybody knows; average about 5.3M |
+| Baseplate | about 1.47M | six Shorts posted 14 to 20 December each passed 13M, the best about 20M | Two or three word titles naming a limit, an object or a stake; big creatures, darker mood; median about 5.4M |
+
+The four rows above come from public stats and guide pages (creatorrecon, grokipedia, playinthistown, townrule), not from the channels themselves; the numbers have different dates and are less certain.
+Ryex update: 771K subscribers. "The Monster Who Ate The Town" (12-25) reached 2.86M in under a day, about 25x his usual first-day pace (Trari). TeamDeam update: 1.1M subscribers; his compilations reach 221K to 1.2M.
+Seen earlier on 2026-12-27: all of Ryex by views; the latest 48 or so of the others. boofer that day: 34 subscribers, 1.2K to 2.8K views a Short; best was the washer folklore horror (2.8K).
 
 ## TikTok competitors (found by web search 2026-12-27; TikTok hides video lists from signed-out visitors, so check with web search and public trend pages)
 | Account | Seen | What works |
@@ -16,7 +23,9 @@ Seen: all of Ryex by views; the latest 48 or so of the others. boofer that day: 
 | @mystoryysss | "breaking something fixes something else" 70.5K likes | One twisted cause-and-effect rule that snowballs |
 | @inthistown107 | Halloween is dangerous; part-two stories, 9.7K likes | School games everybody knows, cliffhangers |
 | @joeys.town | "a monster steals your memories every night" | Scary nightly rule |
-Popular on BOTH apps right now: dancing, giants and monsters, everyday things turned dangerous, losing your memory. ChekenStories on YouTube gets up to 1M a Short with dance.
+
+TikTok check 2026-12-27 (22:30): TikTok pages could not be read. Virlo shows the "monster dances first" trend FADING: 4 creators in 7 days against 42 the week before (87 videos, 21.9M views in all). The "everybody goes out partying" dance is past its peak on one chart (maketrendai 12-23) and still at peak on another (viralremix 12-22). No account above could be confirmed as dead, so none was dropped; their follower counts are not known.
+Popular on both apps (first scan of 12-27; dance has cooled since): dancing, giants and monsters, everyday things turned dangerous, losing your memory. ChekenStories on YouTube gets up to 1M a Short with dance.
 
 ## Use in every script
 1. The rule is about something the viewer does every day (sleep, eat, laugh, blink, their name), said in under 8 words.
@@ -29,7 +38,7 @@ Popular on BOTH apps right now: dancing, giants and monsters, everyday things tu
 ## Original premises to start from (check used_stories first; strike through when used)
 - Never yawn first: something on the hill has not slept in a thousand years.
 - Every candle you blow out goes dark in somebody else's house, and the lamplighter giant keeps count.
-- Your echo answers back, and one day it answers first.
+- Your echo answers back, and one day it answers first. (Careful: a big Gneef hit has a monster that copies voices.)
 - The last person awake has to feed him.
 - Nobody may say goodbye, because it hears the word as an invitation.
 
