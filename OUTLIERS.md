@@ -63,6 +63,7 @@ Take the highest one that is OPEN, or beat it with a better idea. Mark it USED w
 Merged into 2: the "five more minutes in bed" clockmaker.
 
 Used and reserved (leave alone):
+- 0e. 15 USED 2026-12-28 (18:00) [D ordinary thing] - If you laugh, you float away, and a giant keeps you as a balloon; only the worst comedian in the world can bring you down. (Fresh premise; topic 4 above stays OPEN.)
 - 0d. 15 USED 2026-12-28 (16:00) [B nightly monster] - If you blink first, the giant keeps you: a nightly staring contest with a cheat. (Fresh premise; topic 4 above stays OPEN, wait a few days because of the snooze and foot stories.)
 - 0a. 15 USED 2026-12-27 (12:00) - Everyone gets a guardian as big as the danger they will face one day. Everybody's fits in a pocket. Mine has not stopped growing.
 - 1. 15 USED 2026-12-27 (18:00, told by the shadow itself) - Tonight is the one night your shadow can choose to stay with somebody else, and the giant is made of all the shadows that left.
