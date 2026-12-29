@@ -54,6 +54,8 @@ Each video
    First three posted this way on 2026-12-27: Shadow 18:00 (AsU7voUQygo), Guardian 20:00 (iH71gKc7o6k), Foot 22:00 (h5UupM-ZGCY).
    vidIQ is still NOT used for studying competitors or anything that costs credits.
 
+   More traps (2026-12-29, vote part 1): (1) kit/film15 is the newest finished example: holeSet() in yard.mjs cuts a real hole of any outline into the ground, big() puts a giant's eyes on an exact point, fistR() turns a fist so what it holds stays visible, flat() turns the town round so the hill does not hide a giant, sh2.sh makes stills on both cores. (2) vidIQ counts its three YouTube uploads until 2:00 AM Central: a draft can be made before, but publish is refused until then and nothing is queued. (3) `date` and the shot list: caps.py can move captions for a time range (y=...). (4) publish_media.sh: name the files that still wait, laugh.mp4 is still on the media branch. (5) Whole job about 45 minutes, one full render of 12 minutes plus four shots.
+
 Double down on a winner (Diana, 2026-12-28, from a clip about a page that jumps on what works): when RESULTS.md shows one of our videos at 3 times typical views or more, the next free slot gets a NEW story with the same kind of hook and feeling, before any other topic. New rule, characters, world and twist: never a remake.
 
 Slots since 2026-12-28, same time on both networks: 14:00 and 18:00. Runs start 07:41 -> 14:00 and 11:41 -> 18:00. The five slots below are the OLD plan. Tuesday 10:00 and 22:00 and Wednesday 10:00 belong to VOTE_SERIES.md.
