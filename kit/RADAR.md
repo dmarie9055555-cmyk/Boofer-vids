@@ -10,4 +10,6 @@ Free, signed out. Tested by hand on 2026-12-27: one full YouTube Short transcrip
 7. USE. Turn the finding into the topics in OUTLIERS.md and one line in Try next in skill/SKILL.md.
 Clips Diana sends teach the most: study them frame by frame.
 
+NO BROWSER? (works, found 2026-12-28) WebFetch vidiq.com/youtube-stats/channel/@HANDLE/videos/ is a free public page with the newest 48 videos: title, views, date and length. No account, tool or credit. Handles: teamdeam, ryexrblx, studby, gneef, greenbrorants, petersgang, itsbaseplate. Read the page date: some are weeks old. YouTube feeds and TikTok pages refuse automatic reading; leave them.
+
 APP. Diana's own page "Boofer Radar" (artifact c0d48208-a803-4822-8459-1d6266440dd6) shows saved numbers. If this session has artifact database tools (db_list, db_write), update it: collections channels, videos, keywords (same fields as the documents already there, with checkedAt), and answer requests with status "waiting", then mark them done. Exact views, likes and dates for a channel's newest 15 videos: open https://www.youtube.com/feeds/videos.xml?channel_id=UC... in the browser. Search suggestions: https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&q=WORDS. Mark rounded counts rounded:true, leave unknown fields out, save our own notes only and never a transcript. If the tools are missing, skip it.
