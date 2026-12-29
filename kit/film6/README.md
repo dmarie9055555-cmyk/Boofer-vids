@@ -1,5 +1,5 @@
 # film6: the look for LONG videos (from 2026-12-27)
-Diana rejected the film5 ink preview: "it look terrible" (characters, movement, places, whole style), then asked for "better background detail and better sfx and afx". film6 replaces it. She has NOT approved film6 yet: the long-video schedule stays off until she says yes.
+Diana rejected the film5 ink preview: "it look terrible" (characters, movement, places, whole style), then asked for "better background detail and better sfx and afx". film6 replaces it. She APPROVED it on 2026-12-29. Newest finished example: kit/film17.
 ## Setup (run once per session; nothing here is stored in the repo, all of it is free)
 - People: `git clone --depth 1 https://github.com/tonioloewald/dramatis3d /home/claude/dl/ds` (samples/out/*.glb: MakeHuman bodies, clothes, hair, CC0; the skin tone scale is CC BY 4.0, Monk Skin Tone Scale, only if its tones are used; we set our own colours).
 - Movement: `git clone --depth 1 https://github.com/IAFahim/humanoid-clips /home/claude/dl/hc` then `node fbx.mjs` in /home/claude/film6 -> clips.json (86 clips by Quaternius, CC0).

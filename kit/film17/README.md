@@ -1,0 +1,6 @@
+# film17: "Don't Sneeze", the first finished LONG video in the film6 look (2026-12-29, 5:15)
+Diana saw the film6 preview on 2026-12-29 and said "ok make it into a long video": the film6 look is APPROVED for long videos.
+Set up film6 as its README says, copy these files over /home/claude/film6 (film.mjs is the library opening), put script, norm.py, chkmix.py and rv.sh in /home/claude/long.
+Order: say.py script -> asr long.py -> norm.py (words2.json) -> python3 asm.py (film.mjs + shots1-3.js = long.mjs) -> node long.mjs list -> stills.sh "ids" .5 6 name -> worker.sh twice on /home/claude/long/q.txt (one clip per shot, so a bad shot is rendered again alone) -> mix_long.py -> join.
+town.mjs: night street, hill, bakery, vault, sea, mountains, giant (mon) with reach (tIK), giant headphones, props. Reuse the tools and methods, never this story, giant, town or tune.
+Traps: rings, notes and the counter must be placed AFTER cam() (queued in after()); faces turned to +z on the hill need their own sun; crib or crowd people block cameras; a rename of "ring(" also hits "getHexString("; a stereo position over 1 makes the whole mix silent; about 1.8 finished frames a second in all, so 5 minutes is about 90 minutes of rendering; mixing at the same time can run out of memory.

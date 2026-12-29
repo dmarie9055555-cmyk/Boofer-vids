@@ -1,4 +1,4 @@
-> **2026-12-27: Diana rejected the film5 ink look ("it look terrible"). Use kit/film6 (read its README.md) for long videos, never kit/film5. Do not post any long video until she has approved the film6 preview. She asked for better background detail, sound effects and visual effects.**
+> **2026-12-29: Diana APPROVED the film6 look ("ok make it into a long video"). Use kit/film6 with kit/film17 (read both README.md files), never kit/film5's ink look. One long video a week. A strong 5 minutes is better than a padded 8. "Ten Sounds" / "Don't Sneeze" is now USED.**
 
 # Long YouTube videos (Diana, 2026-12-27)
 ## LOOK: ink comic style (Diana's choice, 2026-12-27; long videos only, Shorts keep the blocky look)
@@ -14,7 +14,7 @@ She sent a clip and asked for long videos to look like it. We learned its techni
 - Rig limits: no lip-sync, so other people's lines are short and read by the narrator. Keep hands simple. Check ghost copies never cover the counter.
 - No burned-in captions on long videos; upload is enough. Keep captions for Shorts.
 - Every long video is ONE brand-new story. NO compilations, no reused footage, sets, characters or stories, not from Shorts either ("don't reuse any videos"). Only exception: its own TikTok parts, see the end.
-- The full film goes on YouTube only (parts go on TikTok, see the end). Horizontal 1920x1080, 30 fps: run the engine WITHOUT VERT. 8 to 10 minutes. One EVERY day (changed 2026-12-27): made from 21:11, posts the next day at 15:00 America/Chicago.
+- The full film goes on YouTube only (parts go on TikTok, see the end). Horizontal 1920x1080, 30 fps: run the engine WITHOUT VERT. 8 to 10 minutes. One a WEEK (2026-12-29), posts at 15:00 America/Chicago.
 - Everything in PLAYBOOK.md applies (free voice, checks, no approval needed, not made for kids) except what this file changes.
 The Quality bar in PLAYBOOK.md applies in full.
 REAL ANIMATION, like the Shorts: fully drawn 30 frames a second in the engine, never stills, slides, zooms over a picture or held frames. Diana disliked an earlier long video for exactly that. Render time decides the length: about 5 finished frames a second on 2 cores, so 8 minutes is roughly 50 to 70 minutes of rendering plus fixes. Make it shorter before you make it stiffer.

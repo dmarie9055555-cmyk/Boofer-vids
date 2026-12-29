@@ -1,0 +1,2 @@
+# rv.sh from to name : first, 1/3, 2/3, last frame of each shot
+cd /home/claude/long; for i in $(seq -f %03g $1 $2); do f=v/s$i.mp4; [ -s $f ] || continue; n=$(ffprobe -v error -show_entries stream=nb_frames -of csv=p=0 $f 2>/dev/null); [ -z "$n" ] && continue; a=$((n/3)); b=$((n*2/3)); c=$((n-1)); ffmpeg -v error -y -i $f -vf "select='eq(n,0)+eq(n,$a)+eq(n,$b)+eq(n,$c)',scale=300:-1,tile=4x1" -vsync 0 -frames:v 1 rv/$i.png; done; montage -label '%t' $(for i in $(seq -f %03g $1 $2); do ls rv/$i.png 2>/dev/null; done) -tile 2x -geometry +4+2 -quality 80 rv_$3.jpg
