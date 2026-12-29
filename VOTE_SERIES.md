@@ -44,4 +44,4 @@ Part 2 directions, to be written after the count:
 - 2 HIDE: the town is safe, but when they come out the sister is not under the blanket. She went up alone. Next vote: go after her, or trust her?
 
 ## Log (date, part, title, links, votes for 1, votes for 2, winner)
-- 2026-12-29 | Series 1 Part 1 | In This World, Something Took the GIANT 😱 (You Decide) | TikTok 10:00 through Buffer (post 6b3362417cf40506c884e8ba) | YouTube 10:00 through vidIQ: uploading, vidIQ post e6819436-8fe2-4617-960f-2493c549d261 | votes for 1: not counted yet | votes for 2: not counted yet | winner: open
+- 2026-12-29 | Series 1 Part 1 | In This World, Something Took the GIANT 😱 (You Decide) | TikTok 10:00 through Buffer (post 6b3362417cf40506c884e8ba) | YouTube 10:00 through vidIQ: https://www.youtube.com/watch?v=xvoAw6FlFJk | votes for 1: not counted yet | votes for 2: not counted yet | winner: open
