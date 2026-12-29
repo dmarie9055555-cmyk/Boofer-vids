@@ -51,7 +51,7 @@ def style(V,mood):
     """The tone (first 128 numbers) is always his own; a mood only bends the melody (last 128) a little."""
     p={k:w*MIX for k,w in MOOD[mood][0].items()};v=V[VOICE].copy()
     v[...,128:]=v[...,128:]*(1-sum(p.values()))+sum(V[k][...,128:]*w for k,w in p.items());return v
-def words(t):return re.sub(r"[^a-z0-9' ]",' ',re.sub(r'\[[^\]]*\]',' ',t).lower().replace('\u2019',"'")).split()
+def words(t):return re.sub(r"[^a-z0-9' ]",' ',re.sub(r'\[[^\]]*\]',' ',t).lower().replace('\u2019',"'")).replace('good night','goodnight').split()
 def listener():
     """Speech checker from kit/asr. Without it the lines are not checked, and that is said out loud."""
     d=glob.glob(os.path.join(H,'..','asr','sherpa-onnx-nemo-parakeet*/'))
