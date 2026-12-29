@@ -1,7 +1,8 @@
 # Running boofervids (TikTok) and the YouTube channel
 
 Owner's decisions (2026-12-23, changed 2026-12-27)
-- QUALITY FIRST, with a goal of FIVE Shorts a day on both networks; see Slots and Quality bar. A missed slot is better than a weak video. Long YouTube videos too: LONG_VIDEOS.md.
+- SLOW DOWN (Diana, 2026-12-28: save her monthly usage): TWO regular Shorts a day, plus one three-part voting series a week (VOTE_SERIES.md). This replaces the goal of five a day everywhere in these files. One render per video when the stills pass; no second full render for small polish.
+- QUALITY FIRST on both networks; see Slots and Quality bar. A missed slot is better than a weak video. Long YouTube videos too: LONG_VIDEOS.md.
 - NO ElevenLabs for anything. The voice is the free local narrator in kit/voice.
 - Never reuse a video, footage or story, and no compilations. One exception, asked for by Diana: each long video is also cut into numbered TikTok parts (LONG_VIDEOS.md). Those posts at :30 past the hour do not fill a Short's slot.
 - Every video is based on what is popular NOW (2026-12-27): the subject comes from the top OPEN topic in OUTLIERS.md, which the nightly scan refreshes from competitors on YouTube and TikTok. Use the giant when it makes that topic stronger. Popular means the subject, feeling and pace: the story, characters, title and pictures are always our own.
@@ -54,7 +55,8 @@ Each video
 
 Double down on a winner (Diana, 2026-12-28, from a clip about a page that jumps on what works): when RESULTS.md shows one of our videos at 3 times typical views or more, the next free slot gets a NEW story with the same kind of hook and feeling, before any other topic. New rule, characters, world and twist: never a remake.
 
-Slots (America/Chicago), same time on both networks: 10:00, 12:00, 14:00, 16:00, 18:00. Runs start 23:41, 03:41, 07:41, 11:41, 15:41.
+Slots since 2026-12-28, same time on both networks: 14:00 and 18:00. Runs start 07:41 -> 14:00 and 11:41 -> 18:00. The five slots below are the OLD plan. Tuesday 10:00 and 22:00 and Wednesday 10:00 belong to VOTE_SERIES.md.
+Old slots: 10:00, 12:00, 14:00, 16:00, 18:00. Old runs: 23:41, 03:41, 07:41, 11:41, 15:41.
 Each run takes the EARLIEST empty slot that is at least 2 hours away (the 23:41 run looks at the next day). Normally that is 23:41 -> next day 10:00, 03:41 -> 12:00, 07:41 -> 14:00, 11:41 -> 16:00, 15:41 -> 18:00. Fill one slot per run.
 If the slot time has passed when the video is ready, use the next strong hour the same day (up to 20:00, and not a time another post already has). Later than that, keep it for the next day's 10:00 and say so.
 Before pushing to main, run `git pull --rebase`, because runs can overlap. Before starting, check Buffer list_posts so that a slot never gets two videos.
