@@ -1,0 +1,57 @@
+0 0.00 1.68 0
+1 1.68 1.20 a giant walks
+2 2.88 0.88 Any door
+3 3.76 1.12 Even the fridge
+4 4.88 2.00 And my dog
+5 6.88 1.76 He does not
+6 8.64 1.68 So all day
+7 10.32 1.04 The front door
+8 11.36 0.96 The bathroom
+9 12.32 1.60 The dishwasher
+10 13.92 1.68 Last night
+11 15.60 1.84 And Biscuit
+12 17.44 1.28 The giant unfolded
+13 18.72 1.04 right out of
+14 19.76 1.36 He's as tall
+15 21.12 1.84 and he folds
+16 22.96 1.12 He grabbed
+17 24.08 1.36 Then he climbed
+18 25.44 1.52 and closed
+19 26.96 1.04 Very polite
+20 28.00 1.12 I opened it
+21 29.12 0.88 Just milk
+22 30.00 1.84 One paw
+23 31.84 1.76 Nobody he takes
+24 33.60 1.92 So my neighbors
+25 35.52 0.72 Their ovens
+26 36.24 0.96 Their mailboxes
+27 37.20 1.52 Even the cuckoo
+28 38.72 2.09 I sat by
+29 40.81 1.52 Then the handle
+30 42.33 1.44 See, he locks
+31 43.77 1.36 behind a thousand
+32 45.13 1.04 But he never
+33 46.17 1.20 who opens
+34 47.37 1.20 The fridge popped
+35 48.57 0.48 The oven
+36 49.05 0.96 The washing
+37 50.01 0.96 Every door in
+38 50.97 2.08 And everybody
+39 53.05 1.84 The mailman
+40 54.89 2.24 A whole soccer
+41 57.13 1.52 And last of all
+42 58.65 1.04 Who left
+43 59.69 0.96 door open
+44 60.65 2.00 So the giant came
+45 62.65 1.12 One arm
+46 63.77 1.36 One leg
+47 65.13 2.00 And his face
+48 67.13 1.04 I yelled
+49 68.17 1.12 68.17
+50 69.29 1.68 And for the
+51 70.97 1.45 my dog closed
+52 72.42 0.80 72.42
+53 73.22 0.76 73.22
+54 73.98 1.82 73.98
+55 75.80 1.76 Even the front
+56 77.56 3.04 I'm still
