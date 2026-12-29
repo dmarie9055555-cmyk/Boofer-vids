@@ -19,6 +19,7 @@ Figures below: Buffer, checked 2026-12-28 at 22:30. Buffer had last refreshed Yo
 | 12-23 23:18 | Not My Child | 1,800 | 35 | 103.7 h | 1,795 | - | giant father |
 | 12-23 12:16 | The Wrong One | 1,253 | 26 | 114.7 h | 1,250 | - |  |
 | 12-23 11:02 | Never Wave Back | 1,454 | 18 | 115.9 h | 1,449 | - |  |
+CORRECTION, later on 2026-12-28: VOTE_SERIES.md records the FOOT at 11,379 views at 25 hours (written there by another run; not re-read by the scan). That makes the FOOT our winner, about 6 times typical, and the "double down" rule applies; the voting series follows it. The lines below were written before that figure.
 Typical YouTube Short: about 1.8K (median of the nine videos over 24 hours old; it was 1.5K yesterday). Best: The Sun Is a Giant, 3.6K, twice typical. No video is at 3 times typical, so the "double down" rule is not triggered.
 At about the same age (9 to 10 hours) the foot had 2,208 views and the sun 1,481.
 Most videos barely grow after two days (5 to 40 views in a day); the shirt is the only older one still climbing (+357).
