@@ -24,7 +24,7 @@ Part 1 not posted: skip Parts 2 and 3 that week. Part 2 late: post at the next h
 YouTube: vidIQ route first (0 credits), then Buffer. Buffer takes one YouTube Short per 24 hours, so Parts 1 and 2 cannot both go through it. If a part cannot reach YouTube, post it on TikTok, list it under "YouTube waiting" and say so.
 
 ## Series 1: The Thing That Took the Giant (follows FOOT, our best video: 11,379 views at 25 hours; typical is 1.8K)
-STATUS: Part 1 MADE, posts Tuesday 2026-12-29 10:00 AM on TikTok and YouTube. POSTED. Part 2 MADE (viewers' choice 1, COVER IT), TikTok Tuesday 2026-12-29 10:00 PM; NOT ON YOUTUBE YET (see YouTube waiting below). Part 3 TO WRITE after counting Part 2, for Wednesday 2026-12-30 10:00 AM.
+STATUS: SERIES 1 FINISHED. Part 1 (2026-12-29 10:00), Part 2 (TikTok 2026-12-29 22:00, YouTube 2026-12-30 7:12 AM), Part 3 scheduled for 2026-12-30 10:00 AM on both networks. Next: Series 2, decided by the vote at the end of Part 3 (see "Next world").
 World, cast and models: kit/film15 (start from it: it has everything of kit/film8 plus yard.mjs with the real sunk footprint, the hole, plaza beds, the list, lifeguard, band and statue, and in shots.mjs big() = puts the bigger one's eyes on an exact point, doll() = the giant in its fist, huddle() = shivering, cape() = the town blanket around it, vote() = the choice scene; violet town with lid roofs, tall ginger boy in mint pyjamas who narrates, little sister in marigold onesie, giant in striped nightgown, the far bigger shadow with orange eyes). New shots only.
 Title: "In This World, Something Took the GIANT 😱 (You Decide)"
 Caption opening: "1 = COVER IT, 2 = HIDE. Voting closes tonight."
@@ -45,10 +45,27 @@ Part 2 directions, to be written after the count:
 
 ## Log (date, part, title, links, votes for 1, votes for 2, winner)
 - 2026-12-29 | Series 1 Part 1 | In This World, Something Took the GIANT 😱 (You Decide) | TikTok 10:00 through Buffer (post 6b3362417cf40506c884e8ba) | YouTube 10:00 through vidIQ: https://www.youtube.com/watch?v=xvoAw6FlFJk | counted 2026-12-29 7:15 PM: votes for 1: 1 (TikTok 1) | votes for 2: 0 | YouTube comments could NOT be read (vidIQ: comments may be disabled) | winner: 1 COVER IT. The tool hides who wrote a comment, so we cannot rule out that the one vote is our own.
-- 2026-12-29 | Series 1 Part 2 | You Chose to COVER the Monster 😱 (Part 2) | TikTok 22:00 through Buffer (post 6b346585131484acae47093d) | YouTube: WAITING, vidIQ's 3 places of 12-29 were used | votes for 1: not counted yet | votes for 2: not counted yet | winner: open
+- 2026-12-29 | Series 1 Part 2 | You Chose to COVER the Monster 😱 (Part 2) | TikTok 22:00 through Buffer (post 6b346585131484acae47093d) | YouTube 2026-12-30 7:12 AM through vidIQ: https://www.youtube.com/watch?v=uFNAspFrjoU | counted 2026-12-30 7:12 AM (0 votes) and again 8:15 AM: votes for 1: 1 (YouTube 1, TikTok 0) | votes for 2: 0 | winner: 1 WAKE IT
+- 2026-12-30 | Series 1 Part 3 | You Chose to WAKE the Monster 😱 (Part 3) | TikTok 10:00 through Buffer (post 6b350baeefeef029ca11667b) | YouTube 10:00 through vidIQ: https://www.youtube.com/watch?v=RShgXYbkTGs | votes for next world: not counted yet
 
-## YouTube waiting (series)
-- Part 2: saved vidIQ draft, postId 4b69a227-90cc-463e-8467-6a8fa8659426 (title, text and video are in it, 0 credits, no publish time, so it goes out as soon as it is published). Publish is refused until 2:00 AM Central on 2026-12-30. The Part 3 run does this FIRST: vidiq_social_post_draft_get for the revision, then vidiq_social_post_publish once, before Part 3 goes up. Then delete this line. Buffer asset 6b34657687c7f094fe8764e8.
+## Next world (vote at the end of Series 1 Part 3; count it before writing Series 2 Part 1)
+- 1 = MIRROR: a world where your mirror wakes up before you do.
+- 2 = TEETH: a world where your baby teeth come back.
+Votes for 1: not counted yet. Votes for 2: not counted yet. No votes: choose the stronger one and do not say viewers chose.
+
+## Numbers of Series 1 (read 2026-12-30, 8:15 AM)
+| Part | YouTube views / comments | TikTok views / comments |
+|---|---|---|
+| 1 | NOT ON THE CHANNEL any more (xvoAw6FlFJk is missing from the channel's own list; nobody in these runs removed it) | 104 / 1 |
+| 2 | 648 after 1 hour / 1 | 52 after 10 hours / 0 |
+| 3 | not posted yet | not posted yet |
+A usual recent video: about 1,200 views and 0 comments on YouTube, about 65 views and 0 comments on TikTok. So voting brings a first comment where the usual video has none, but only one per part: too few to call it a success.
+
+## Lessons for the next series
+- COUNT AGAIN right before scheduling. On 2026-12-30 the first vote arrived at 7:46 AM, 34 minutes after Part 2 reached YouTube and after the count; the first film said "nobody dared to choose" and had to be stopped and its middle rebuilt.
+- So that people can vote, Part 2 must be on YouTube the same evening: keep one of vidIQ's three places of Tuesday for it.
+- A vidIQ post that is already sent to YouTube still uses a place when it is cancelled. Cancelling: draft_update with replaceScheduled true, privacyStatus private, publishAt null; the first try can fail, the second worked. Always check with user_videos that scheduledPublishAt is empty.
+- vidIQ gives 20 free credits a day (vidiq_daily_credits_claim): enough for four reads. Never buy.
 
 ## Series 1, Part 2 AS MADE (kit/film19 has everything; new shots only for Part 3)
 In this world, you told us to cover the monster. So we did! We pulled the blanket off the whole town, and threw it over the biggest thing alive. It stopped shivering.
@@ -73,3 +90,26 @@ Part 3 directions, to be written after the count (Part 3 ENDS the story):
 - 2 HIDE IT: the whole town piles trees and houses on the blanket, but a foot sticks out. She lifts every roof, and the old rule turns out to be HERS: she takes whoever's foot sticks out, because she is only ever checking that children are covered. She tucks in the baby, then the whole town, one by one. Cost: she puts the lid back on and it is dark until somebody finds the stars.
 - Last line of Part 3: a vote between two worlds for the next series.
 Comments on YouTube could not be read on Part 1: if Part 2 is the same, count TikTok only and say so.
+
+
+## Series 1, Part 3 AS MADE (kit/film20 has everything)
+In this world, the sky is a lid. And something just opened it! It was the monster's mom. She was looking for her baby.
+Wake it, or hide it? You said wake it! So my sister grabbed the trumpet.
+
+The baby opened one eye. Then it screamed! It kicked off its blanket. It kicked over the bakery!
+Its mom came running, right over our town! Even our giant lay down, and pretended to be a hill.
+The baby saw her. Her hand came down! I closed my eyes. She pulled the blanket over its toes.
+And the baby stopped crying. That's it? It just had cold feet?
+
+All our lives, we hid our feet from the thing in the dark. She wasn't taking anybody. She was checking that we were covered.
+So she tucked in the whole town. The lifeguard. The wedding band. Even the dog got a kiss goodnight.
+Then she found our giant. He stayed awake every night, just to hide us. She put him in the baby's arms. Finally, he slept.
+
+But we gave our blanket away. My feet were bare. And those giant eyes stopped on me.
+There were no blankets left. So she reached up, picked a cloud, and tucked us in.
+Then she picked up her baby, and closed the sky. It was so dark! My sister whispered, How will we breathe?
+Then we heard a pop! One tiny hole, full of light. Then another. And another!
+And that's what stars are.
+
+Now pick our next world! Comment one, your mirror wakes up before you. Comment two, your baby teeth come back.
+What it closes: the sky is a lid; the thing in the dark was a mother checking that everybody's feet are covered; the giant stayed awake to hide the town and finally sleeps in the baby's arms; Ollie is the only one with bare feet, so she tucks him and his sister in with a cloud; the stars are air holes.
