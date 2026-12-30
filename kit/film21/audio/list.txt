@@ -1,0 +1,75 @@
+0 0.00 1.44 0
+1 1.44 1.04 up the stairs
+2 2.48 0.96 he keeps you
+3 3.44 1.44 And I just
+4 4.88 1.52 You turn off
+5 6.40 1.12 then you run
+6 7.52 1.36 That's because
+7 8.88 0.64 So every night
+8 9.52 1.60 the whole town
+9 11.12 2.00 My neighbors
+10 13.12 0.64 together
+11 13.76 1.36 The man next
+12 15.12 1.28 goldfish go
+13 16.40 1.60 He's on
+14 18.00 2.00 And Gary just
+15 20.00 1.36 That still counts
+16 21.36 1.04 We miss Gary
+17 22.40 1.12 I needed a
+18 23.52 1.60 So I started
+19 25.12 2.16 By bedtime
+20 27.28 1.28 Then the light
+21 28.56 0.72 Everybody ran
+22 29.28 0.80 My mom passed
+23 30.08 0.88 My dad passed
+24 30.96 1.36 Our turtle
+25 32.32 1.76 I could feel
+26 34.08 1.20 But my sister
+27 35.28 1.68 She's the fastest
+28 36.96 1.60 She has never
+29 38.56 0.64 She picked me
+30 39.20 1.20 and threw me
+31 40.40 1.44 And then she
+32 41.84 0.72 I looked down
+33 42.56 1.44 He's as tall
+34 44.00 1.92 His coat has
+35 45.92 1.12 And there was
+36 47.04 1.20 every single one
+37 48.24 0.64 I was safe
+38 48.88 1.38 I could just
+39 50.26 1.36 So I went
+40 51.62 1.12 On my butt
+41 52.74 1.36 Hey I'm the
+42 54.10 0.72 He reached for
+43 54.82 0.96 He got my crutch
+44 55.78 1.04 He got my other
+45 56.82 2.24 I was going
+46 59.06 1.76 Then he put
+47 60.82 0.64 That was weird
+48 61.46 1.84 He never climbs
+49 63.30 1.44 So I pointed
+50 64.74 1.12 and I said
+51 65.86 1.36 chasing me
+52 67.22 1.12 who's last
+53 68.34 1.20 He looked behind
+54 69.54 0.64 Nobody
+55 70.18 1.12 He looked at
+56 71.30 1.36 And he said
+57 72.66 1.44 His own hand
+58 74.10 1.12 He tried to
+59 75.22 1.20 It flipped him
+60 76.42 1.52 shook him
+61 77.94 0.88 Nine goldfish
+62 78.82 0.56 Gary
+63 79.38 0.96 And my sister
+64 80.34 1.52 She said you
+65 81.86 1.92 I said somebody
+66 83.78 2.00 Now nobody in
+67 85.78 1.60 But last night
+68 87.38 1.20 and I heard
+69 88.58 0.72 Right behind me
+70 89.30 0.56 Faster
+71 89.86 0.56 It was him
+72 90.42 1.20 He ran right
+73 91.62 1.60 He didn't want
+74 93.22 1.98 Wait
