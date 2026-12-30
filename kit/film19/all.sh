@@ -1,0 +1,1 @@
+bash sh2.sh /tmp/a.png 9 300 $(for i in $(seq 0 17);do echo $i@${1:-.6};done); bash sh2.sh /tmp/b.png 9 300 $(for i in $(seq 18 35);do echo $i@${1:-.6};done);  bash sh2.sh /tmp/c.png 8 300 $(for i in $(seq 36 51);do echo $i@${1:-.6};done)

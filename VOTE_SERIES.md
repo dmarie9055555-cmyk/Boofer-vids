@@ -24,7 +24,7 @@ Part 1 not posted: skip Parts 2 and 3 that week. Part 2 late: post at the next h
 YouTube: vidIQ route first (0 credits), then Buffer. Buffer takes one YouTube Short per 24 hours, so Parts 1 and 2 cannot both go through it. If a part cannot reach YouTube, post it on TikTok, list it under "YouTube waiting" and say so.
 
 ## Series 1: The Thing That Took the Giant (follows FOOT, our best video: 11,379 views at 25 hours; typical is 1.8K)
-STATUS: Part 1 MADE, posts Tuesday 2026-12-29 10:00 AM on TikTok and YouTube. Part 2 TO WRITE after the count, Part 3 after that.
+STATUS: Part 1 MADE, posts Tuesday 2026-12-29 10:00 AM on TikTok and YouTube. POSTED. Part 2 MADE (viewers' choice 1, COVER IT), TikTok Tuesday 2026-12-29 10:00 PM; NOT ON YOUTUBE YET (see YouTube waiting below). Part 3 TO WRITE after counting Part 2, for Wednesday 2026-12-30 10:00 AM.
 World, cast and models: kit/film15 (start from it: it has everything of kit/film8 plus yard.mjs with the real sunk footprint, the hole, plaza beds, the list, lifeguard, band and statue, and in shots.mjs big() = puts the bigger one's eyes on an exact point, doll() = the giant in its fist, huddle() = shivering, cape() = the town blanket around it, vote() = the choice scene; violet town with lid roofs, tall ginger boy in mint pyjamas who narrates, little sister in marigold onesie, giant in striped nightgown, the far bigger shadow with orange eyes). New shots only.
 Title: "In This World, Something Took the GIANT 😱 (You Decide)"
 Caption opening: "1 = COVER IT, 2 = HIDE. Voting closes tonight."
@@ -44,4 +44,32 @@ Part 2 directions, to be written after the count:
 - 2 HIDE: the town is safe, but when they come out the sister is not under the blanket. She went up alone. Next vote: go after her, or trust her?
 
 ## Log (date, part, title, links, votes for 1, votes for 2, winner)
-- 2026-12-29 | Series 1 Part 1 | In This World, Something Took the GIANT 😱 (You Decide) | TikTok 10:00 through Buffer (post 6b3362417cf40506c884e8ba) | YouTube 10:00 through vidIQ: https://www.youtube.com/watch?v=xvoAw6FlFJk | votes for 1: not counted yet | votes for 2: not counted yet | winner: open
+- 2026-12-29 | Series 1 Part 1 | In This World, Something Took the GIANT 😱 (You Decide) | TikTok 10:00 through Buffer (post 6b3362417cf40506c884e8ba) | YouTube 10:00 through vidIQ: https://www.youtube.com/watch?v=xvoAw6FlFJk | counted 2026-12-29 7:15 PM: votes for 1: 1 (TikTok 1) | votes for 2: 0 | YouTube comments could NOT be read (vidIQ: comments may be disabled) | winner: 1 COVER IT. The tool hides who wrote a comment, so we cannot rule out that the one vote is our own.
+- 2026-12-29 | Series 1 Part 2 | You Chose to COVER the Monster 😱 (Part 2) | TikTok 22:00 through Buffer (post 6b346585131484acae47093d) | YouTube: WAITING, vidIQ's 3 places of 12-29 were used | votes for 1: not counted yet | votes for 2: not counted yet | winner: open
+
+## YouTube waiting (series)
+- Part 2: saved vidIQ draft, postId 4b69a227-90cc-463e-8467-6a8fa8659426 (title, text and video are in it, 0 credits, no publish time, so it goes out as soon as it is published). Publish is refused until 2:00 AM Central on 2026-12-30. The Part 3 run does this FIRST: vidiq_social_post_draft_get for the revision, then vidiq_social_post_publish once, before Part 3 goes up. Then delete this line. Buffer asset 6b34657687c7f094fe8764e8.
+
+## Series 1, Part 2 AS MADE (kit/film19 has everything; new shots only for Part 3)
+In this world, you told us to cover the monster. So we did! We pulled the blanket off the whole town, and threw it over the biggest thing alive. It stopped shivering.
+Now every foot in town was showing. And that thing hunts by feet. It bent down. It sniffed my sister's toes. I couldn't look! And then... it yawned.
+
+Its hand fell open! The giant dropped out, right onto the bakery. He was fine. He landed on the bread.
+We did it! It was asleep. With its thumb in its mouth. Wait. Its thumb?
+The giant looked at me and whispered, That's not a monster. That's a baby.
+
+It wasn't hunting our feet. It was playing this little piggy! The mayor's house was its rattle! He was still inside.
+So my sister tucked it in. The whole town tiptoed. The wedding band played a lullaby. Even the dog held his breath.
+But the giant wasn't smiling. He pointed up.
+
+The stars went out. One by one. And the sky came off, like a lid! Two eyes looked in. Each one was bigger than the moon.
+It was the baby's mom. And she was looking for her baby.
+
+If we wake it, it can go home. But it will scream, and she'll come running, right over our town. If we hide it, she might leave. But first, she'll lift every roof in the world to find it.
+She's leaning in right now! So you decide. Comment one, we wake the baby. Comment two, we hide the baby. You have until morning.
+Facts Part 3 must keep: the monster is a BABY, asleep behind the town under the town blanket, thumb in its mouth, pink cheeks, a purple curl; it was never hunting feet, it plays this little piggy; the mayor's house was its rattle and the mayor was inside; the giant sits stuck in the bakery (bread, sign BAKERY); the sky is a LID with a gold rim that its mother lifted (pink and yellow curlers, long lashes, amber eyes, pink nails); the moon hangs on a string. She is leaning in. Everybody's feet are showing.
+Part 3 directions, to be written after the count (Part 3 ENDS the story):
+- 1 WAKE IT: the sister blows the trumpet, the baby screams, and the mother comes running over the town. It will not stop crying until somebody plays this little piggy with ITS toes: the whole town on one giant foot. It laughs, she stops with her slipper over the town and carries it home. Cost: the baby will not let go of the blanket, or of the giant, its favourite doll. The boy must talk the giant free, or let him go.
+- 2 HIDE IT: the whole town piles trees and houses on the blanket, but a foot sticks out. She lifts every roof, and the old rule turns out to be HERS: she takes whoever's foot sticks out, because she is only ever checking that children are covered. She tucks in the baby, then the whole town, one by one. Cost: she puts the lid back on and it is dark until somebody finds the stars.
+- Last line of Part 3: a vote between two worlds for the next series.
+Comments on YouTube could not be read on Part 1: if Part 2 is the same, count TikTok only and say so.
