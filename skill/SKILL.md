@@ -88,6 +88,7 @@ Animation style that is popular in both (learn it, draw our own): full-body come
 8. Honest limits: runs read titles, views, chapters and pictures of competitors, and measure our own files. Say plainly when a video could only be read, not watched. When Diana sends a clip, read it frame by frame and add what it teaches.
 
 ## Try next (untested ideas from popular videos; move to a rule or delete after trying)
+- Say the bond first ("my best friend and I ..."), then let the rule threaten it: a friend instead of a brother or sister. Source: titles at TeamDeam, scan of 2027-01-01; not watched.
 - (tried once on 2026-12-27 in the shadow story, wait for views) The danger ties TWO people together (you and your sister, your best friend), not one person alone. Source: Radar on TeamDeam, 2026-12-27.
 - A counter on screen for the whole long video (trial 2 of 5, wave 3 of 4). Source: Sky Trials, elemental tsunamis.
 - The whole town dances as the danger, not as decoration. Source: @talesbyyoshi, ChekenStories. (Trend fading on TikTok by 2026-12-27: low priority.)
